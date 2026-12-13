@@ -14,8 +14,35 @@ export interface RouteSeoBundle {
   robotsDirective: string;
   socialImage: string;
   socialImageAlt: string;
+  socialImageType?: string;
+  socialImageWidth?: number;
+  socialImageHeight?: number;
   jsonLd: Record<string, unknown> | null;
   noscriptHtml: string;
+}
+
+const VERIFIED_PROFILE_SAME_AS = [
+  'https://himanshuchandelkar.in',
+  'https://spotify.himanshuchandelkar.in',
+  'https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi',
+  'https://www.linkedin.com/in/himanshuchandelkar',
+  'https://www.instagram.com/himanshuchandelkar',
+  'https://x.com/0x_HimanshuX',
+  'https://www.threads.com/@himanshuchandelkar',
+  'https://www.youtube.com/@Himanshuchandelkar',
+  'https://www.youtube.com/@himanshuyt2007',
+  'https://substack.com/@himanshuchandelkar',
+  'https://medium.com/@Himanshuchandelkar',
+  'https://github.com/himanshuchandelkar',
+  'https://www.kaggle.com/himanshuchandelkar',
+  'https://www.reddit.com/user/himanshuchandelkar',
+  'https://gravatar.com/himanshuchandelkar',
+];
+
+function normalizeSocialUrl(rawUrl: string): string {
+  const clean = sanitizeExternalUrl(rawUrl).replace(/\/+$/, '');
+  if (!clean.startsWith('http://') && !clean.startsWith('https://')) return '';
+  return clean.replace(/^(https?:\/\/(?:www\.)?linkedin\.com)\/In\//i, '$1/in/');
 }
 
 export function escapeHtml(input: string): string {
@@ -98,46 +125,67 @@ export function getCanonicalOrigin(config: SiteConfig, explicitOrigin?: string):
   return `https://${cleanDomain}`;
 }
 
+export function getNormalizedDomain(config: SiteConfig): string {
+  return (config.brand.domainName || 'spotify.himanshuchandelkar.in')
+    .replace(/^https?:\/\//i, '')
+    .replace(/\/+$/, '')
+    .toLowerCase();
+}
+
 export function buildSeoTitle(config: SiteConfig): string {
-  const curator = config.brand.curatorName?.trim() || config.brand.domainName;
-  const candidate = `${curator} – Curated Spotify Playlists`;
+  const curator = config.brand.curatorName?.trim() || getNormalizedDomain(config);
+  const candidate = `${curator} | Curated Spotify Playlists`;
   if (candidate.length <= 60) return candidate;
-  return `${config.brand.domainName} – Spotify Playlists`;
+  return `${getNormalizedDomain(config)} | Spotify Playlists`;
 }
 
 export function buildPlaylistSeoTitle(config: SiteConfig, playlist: Playlist): string {
-  const curator = config.brand.curatorName?.trim() || config.brand.domainName;
-  const full = `${playlist.title} – Spotify Playlist by ${curator}`;
+  const curator = config.brand.curatorName?.trim() || getNormalizedDomain(config);
+  const full = `${playlist.title} | Spotify Playlist by ${curator}`;
   if (full.length <= 64) return full;
-  const medium = `${playlist.title} – ${curator} Spotify Playlist`;
+  const medium = `${playlist.title} | ${curator} Spotify Playlist`;
   if (medium.length <= 64) return medium;
-  return `${playlist.title} – ${curator}`;
+  return `${playlist.title} | ${curator}`;
+}
+
+function formatNameListWithinBudget(prefix: string, names: string[], maxLen: number): string {
+  const cleanNames = names.map((n) => n.trim()).filter(Boolean);
+  if (cleanNames.length === 0) return '';
+
+  const formatJoin = (items: string[]) => {
+    if (items.length === 1) return `${prefix}${items[0]}.`;
+    return `${prefix}${items.slice(0, -1).join(', ')} & ${items[items.length - 1]}.`;
+  };
+
+  // Pick the most complete subset in order that stays cleanly under maxLen without trailing "..."
+  const chosen: string[] = [];
+  for (const name of cleanNames) {
+    const trial = [...chosen, name];
+    if (formatJoin(trial).length <= maxLen) {
+      chosen.push(name);
+    }
+  }
+  if (chosen.length > 0) {
+    return formatJoin(chosen);
+  }
+  return truncateAtWord(`${prefix}${cleanNames[0]}.`, maxLen);
 }
 
 export function buildSeoDescription(config: SiteConfig): string {
   const visible = config.playlists.filter((p) => p.visible);
-  const curator = config.brand.curatorName?.trim() || config.brand.domainName;
-  const names = visible
-    .slice(0, 5)
-    .map((p) => p.title)
-    .join(', ');
+  const curator = config.brand.curatorName?.trim() || getNormalizedDomain(config);
+  const titles = visible.map((p) => p.title);
 
-  if (names) {
-    return truncateAtWord(
-      `Stream Spotify playlists by ${curator}: ${names}. Explore full tracklists, featured artists, and direct Spotify links.`,
-      160
-    );
+  if (titles.length > 0) {
+    return formatNameListWithinBudget(`Curated Spotify playlists by ${curator} - `, titles, 118);
   }
 
-  return truncateAtWord(
-    `Explore curated Spotify playlists and full tracklists by ${curator}.`,
-    160
-  );
+  return `Curated Spotify playlists and full tracklists by ${curator}.`;
 }
 
 export function buildPlaylistSeoDescription(config: SiteConfig, playlist: Playlist): string {
-  const curator = config.brand.curatorName?.trim() || config.brand.domainName;
-  const topArtists = extractTopArtists(playlist.tracks, 4);
+  const curator = config.brand.curatorName?.trim() || getNormalizedDomain(config);
+  const topArtists = extractTopArtists(playlist.tracks, 3);
   const cleanDesc = (playlist.description || '').replace(/\s+/g, ' ').trim();
   const descSentence = cleanDesc
     ? /[.!?]$/.test(cleanDesc)
@@ -146,25 +194,29 @@ export function buildPlaylistSeoDescription(config: SiteConfig, playlist: Playli
     : '';
   const trackLabel = `${playlist.tracks.length} ${playlist.tracks.length === 1 ? 'track' : 'tracks'}`;
 
-  if (descSentence && topArtists.length > 0) {
-    return truncateAtWord(
-      `${descSentence} ${trackLabel} featuring ${topArtists.join(', ')}. Curated by ${curator} on Spotify.`,
-      160
-    );
-  }
   if (descSentence) {
-    return truncateAtWord(`${descSentence} ${trackLabel} curated by ${curator} on Spotify.`, 160);
+    const withArtists =
+      topArtists.length > 0
+        ? `${descSentence} ${trackLabel} featuring ${topArtists.join(', ')} - curated by ${curator}.`
+        : '';
+    if (withArtists && withArtists.length <= 155) {
+      return withArtists;
+    }
+    const withCurator = `${descSentence} ${trackLabel} curated by ${curator} on Spotify.`;
+    if (withCurator.length <= 155) {
+      return withCurator;
+    }
+    if (descSentence.length <= 155) {
+      return descSentence;
+    }
+    return truncateAtWord(descSentence, 155);
   }
+
   if (topArtists.length > 0) {
-    return truncateAtWord(
-      `Stream "${playlist.title}" on Spotify — ${trackLabel} featuring ${topArtists.join(', ')}, curated by ${curator}.`,
-      160
-    );
+    const candidate = `Stream ${playlist.title} on Spotify - ${trackLabel} featuring ${topArtists.join(', ')}, curated by ${curator}.`;
+    if (candidate.length <= 155) return candidate;
   }
-  return truncateAtWord(
-    `Stream "${playlist.title}" on Spotify — ${trackLabel} curated by ${curator}.`,
-    160
-  );
+  return `Stream ${playlist.title} on Spotify - ${trackLabel} curated by ${curator}.`;
 }
 
 export function buildPlaylistKeywords(config: SiteConfig, playlist: Playlist): string {
@@ -262,16 +314,16 @@ function buildPlaylistSchema(
 }
 
 function buildCuratorEntity(config: SiteConfig, origin: string) {
-  const visiblePlaylists = config.playlists.filter((p) => p.visible);
   const curatorId = `${origin}/#curator`;
 
   const seenSameAs = new Set<string>();
   const sameAsLinks: string[] = [];
   for (const rawUrl of [
-    config.brand.spotifyProfileUrl,
     config.curator.websiteUrl || '',
-    config.curator.instagramUrl || '',
+    config.brand.spotifyProfileUrl,
     config.curator.linkedinUrl || '',
+    config.curator.instagramUrl || '',
+    ...VERIFIED_PROFILE_SAME_AS,
     ...config.curator.socialButtons
       .filter((b) => b.visible && b.actionType === 'link')
       .map((b) => b.url),
@@ -279,8 +331,8 @@ function buildCuratorEntity(config: SiteConfig, origin: string) {
       .filter((b) => b.visible && b.actionType === 'link')
       .map((b) => b.url),
   ]) {
-    const cleanUrl = sanitizeExternalUrl(rawUrl).replace(/\/+$/, '');
-    if (!cleanUrl.startsWith('http://') && !cleanUrl.startsWith('https://')) continue;
+    const cleanUrl = normalizeSocialUrl(rawUrl);
+    if (!cleanUrl) continue;
     const lower = cleanUrl.toLowerCase();
     if (
       lower === 'https://www.instagram.com' ||
@@ -297,17 +349,37 @@ function buildCuratorEntity(config: SiteConfig, origin: string) {
   }
 
   const curatorRole = config.brand.curatorRole?.trim() || 'Playlist Curator';
+  const fullName = (config.brand.curatorName || 'Himanshu Chandelkar').trim();
+  const nameParts = fullName.split(/\s+/).filter(Boolean);
+  const givenName = nameParts[0] || fullName;
+  const familyName = nameParts.length > 1 ? nameParts.slice(1).join(' ') : undefined;
+
+  const alternateNames = Array.from(
+    new Set(
+      [
+        givenName,
+        '0x_HimanshuX',
+        config.brand.spotifyHandle?.trim() || '',
+      ].filter((val) => val && val.toLowerCase() !== fullName.toLowerCase())
+    )
+  );
+
+  const entityHomeUrl = normalizeSocialUrl(config.curator.websiteUrl || '') || `${origin}/about`;
+  const cleanEmail = (config.curator.contactEmail || '').trim().toLowerCase();
 
   return {
     '@type': 'Person',
     '@id': curatorId,
-    name: config.brand.curatorName,
-    alternateName: config.brand.spotifyHandle,
+    name: fullName,
+    givenName,
+    ...(familyName ? { familyName } : {}),
+    alternateName: alternateNames,
     jobTitle: curatorRole,
     description: config.curator.bio,
     ...(config.brand.curatorAvatarUrl ? { image: config.brand.curatorAvatarUrl } : {}),
-    url: `${origin}/about`,
-    ...(config.curator.contactEmail ? { email: `mailto:${config.curator.contactEmail}` } : {}),
+    url: entityHomeUrl,
+    mainEntityOfPage: `${origin}/about`,
+    ...(cleanEmail ? { email: `mailto:${cleanEmail}` } : {}),
     ...(config.curator.location
       ? {
           homeLocation: {
@@ -317,14 +389,7 @@ function buildCuratorEntity(config: SiteConfig, origin: string) {
         }
       : {}),
     sameAs: sameAsLinks,
-    knowsAbout: Array.from(
-      new Set([
-        'Spotify Playlist Curation',
-        ...visiblePlaylists.map((p) => p.title).filter(Boolean),
-        ...visiblePlaylists.map((p) => p.mood).filter(Boolean),
-        ...visiblePlaylists.map((p) => resolvePlaylistCategory(p)),
-      ])
-    ),
+    knowsAbout: ['Spotify Playlist Curation', 'Music Curation'],
   };
 }
 
@@ -400,7 +465,7 @@ export function buildStructuredDataGraph(
         '@type': 'WebSite',
         '@id': websiteId,
         url: `${origin}/`,
-        name: config.brand.domainName,
+        name: getNormalizedDomain(config),
         alternateName: `${config.brand.curatorName} Spotify Playlists`,
         description: buildSeoDescription(config),
         inLanguage: 'en',
@@ -712,7 +777,6 @@ export function resolveRouteSeo(
   const isPlaylistDetail = cleanRoute.startsWith('/playlist/');
 
   const visiblePlaylists = config.playlists.filter((p) => p.visible);
-  const featured = visiblePlaylists.find((p) => p.featured) || visiblePlaylists[0];
   const matchedPlaylist = isPlaylistDetail
     ? findPlaylistBySlug(visiblePlaylists, cleanRoute.slice('/playlist/'.length))
     : null;
@@ -732,55 +796,62 @@ export function resolveRouteSeo(
 
   const canonicalUrl = `${origin}${canonicalPath}`;
 
+  const normalizedDomain = getNormalizedDomain(config);
+  const defaultOgImage = `${origin}/og-image.png`;
+
   let title = buildSeoTitle(config);
   let description = buildSeoDescription(config);
   let keywords = buildSiteKeywords(config);
   let ogType: RouteSeoBundle['ogType'] = 'website';
   let robotsDirective =
     'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
-  let socialImage =
-    featured?.coverUrl || config.brand.curatorAvatarUrl || `${origin}/favicon.svg`;
-  let socialImageAlt = `${config.brand.curatorName} — ${featured?.title || config.brand.domainName}`;
+  let socialImage = defaultOgImage;
+  let socialImageAlt = `${config.brand.curatorName} - Curated Spotify Playlists`;
+  let socialImageType: string | undefined = 'image/png';
+  let socialImageWidth: number | undefined = 1200;
+  let socialImageHeight: number | undefined = 630;
   let jsonLd: Record<string, unknown> | null = null;
   let noscriptHtml = buildHomeNoscriptHtml(config, origin);
 
   if (isAdminRoute) {
-    title = `Admin Studio – ${config.brand.domainName}`;
+    title = `Admin Studio | ${normalizedDomain}`;
     robotsDirective = 'noindex, nofollow';
     jsonLd = null;
   } else if (isProfileRoute) {
-    title = `About ${config.brand.curatorName} – Profile & Playlists`;
+    title = `About ${config.brand.curatorName} | Profile & Playlists`;
     ogType = 'profile';
     const roleLabel = config.brand.curatorRole?.trim() || 'Playlist Curator';
-    const identity = [roleLabel, config.curator.location].filter(Boolean).join(' · ');
-    description = truncateAtWord(
-      `${config.brand.curatorName}${identity ? ` (${identity})` : ''} — ${config.curator.bio}`,
-      160
-    );
+    const cleanEmail = (config.curator.contactEmail || '').trim().toLowerCase();
+    description = cleanEmail
+      ? `About ${config.brand.curatorName} - curated Spotify playlists, direct contact (${cleanEmail}), and official links.`
+      : `About ${config.brand.curatorName} - curated Spotify playlists and official profile links.`;
     keywords = Array.from(
       new Set([
         config.brand.curatorName,
         roleLabel,
         config.curator.location || '',
         'Spotify Playlist Curator',
-        config.brand.domainName,
-        'HimanshuChandelkar.in',
+        normalizedDomain,
+        'himanshuchandelkar.in',
       ])
     )
       .filter(Boolean)
       .join(', ');
-    if (config.brand.curatorAvatarUrl) {
-      socialImage = config.brand.curatorAvatarUrl;
-      socialImageAlt = `${config.brand.curatorName} — Curator portrait`;
-    }
+    socialImage = defaultOgImage;
+    socialImageAlt = `${config.brand.curatorName} - Curated Spotify Playlists & Profile`;
+    socialImageType = 'image/png';
+    socialImageWidth = 1200;
+    socialImageHeight = 630;
     jsonLd = buildAboutProfileGraph(config, canonicalUrl, origin);
     noscriptHtml = buildProfileNoscriptHtml(config, origin);
   } else if (isPlaylistsIndex) {
-    title = `All Playlists – ${config.brand.curatorName}`;
-    description = truncateAtWord(
-      `Browse all ${visiblePlaylists.length} curated Spotify playlists by ${config.brand.curatorName}. Filter by Mood, Genre, or Activities and inspect every tracklist.`,
-      160
-    );
+    title = `All Playlists | ${config.brand.curatorName}`;
+    description = `Browse all ${visiblePlaylists.length} curated Spotify playlists by ${config.brand.curatorName} with full tracklists and direct Spotify links.`;
+    socialImage = defaultOgImage;
+    socialImageAlt = `${config.brand.curatorName} - All Curated Spotify Playlists`;
+    socialImageType = 'image/png';
+    socialImageWidth = 1200;
+    socialImageHeight = 630;
     jsonLd = buildPlaylistsIndexGraph(config, canonicalUrl, origin);
     noscriptHtml = buildHomeNoscriptHtml(config, origin);
   } else if (isPlaylistDetail) {
@@ -791,12 +862,20 @@ export function resolveRouteSeo(
       ogType = 'music.playlist';
       if (matchedPlaylist.coverUrl) {
         socialImage = matchedPlaylist.coverUrl;
+        socialImageType = undefined;
+        socialImageWidth = undefined;
+        socialImageHeight = undefined;
+      } else {
+        socialImage = defaultOgImage;
+        socialImageType = 'image/png';
+        socialImageWidth = 1200;
+        socialImageHeight = 630;
       }
-      socialImageAlt = `${matchedPlaylist.title} — Spotify playlist by ${config.brand.curatorName}`;
+      socialImageAlt = `${matchedPlaylist.title} - Spotify Playlist by ${config.brand.curatorName}`;
       jsonLd = buildPlaylistDetailGraph(config, matchedPlaylist, canonicalUrl, origin);
       noscriptHtml = buildPlaylistNoscriptHtml(config, matchedPlaylist, origin);
     } else {
-      title = `Playlist Not Found – ${config.brand.curatorName}`;
+      title = `Playlist Not Found | ${config.brand.curatorName}`;
       robotsDirective = 'noindex, follow';
       jsonLd = null;
     }
@@ -813,6 +892,9 @@ export function resolveRouteSeo(
     robotsDirective,
     socialImage,
     socialImageAlt,
+    socialImageType,
+    socialImageWidth,
+    socialImageHeight,
     jsonLd,
     noscriptHtml,
   };
@@ -848,7 +930,7 @@ export function buildSitemapXml(
       changefreq: 'weekly',
       priority: pl.featured ? '0.9' : '0.85',
       image: safeCover,
-      imageTitle: `${pl.title} – Spotify Playlist by ${config.brand.curatorName}`,
+      imageTitle: `${pl.title} | Spotify Playlist by ${config.brand.curatorName}`,
     };
   });
 
@@ -999,10 +1081,16 @@ function upsertCanonical(href: string) {
   link.href = href;
 }
 
+function removeMeta(selector: string) {
+  const el = document.head.querySelector<HTMLMetaElement>(selector);
+  if (el) el.remove();
+}
+
 export function syncDocumentSeo(config: SiteConfig, route: string) {
   if (typeof document === 'undefined' || typeof window === 'undefined') return;
 
   const seo = resolveRouteSeo(config, route, window.location.origin);
+  const normalizedDomain = getNormalizedDomain(config);
 
   document.title = seo.title;
 
@@ -1015,19 +1103,50 @@ export function syncDocumentSeo(config: SiteConfig, route: string) {
 
   // OpenGraph tags
   upsertMeta('meta[property="og:type"]', { property: 'og:type' }, seo.ogType);
-  upsertMeta('meta[property="og:site_name"]', { property: 'og:site_name' }, config.brand.domainName);
+  upsertMeta('meta[property="og:site_name"]', { property: 'og:site_name' }, normalizedDomain);
   upsertMeta('meta[property="og:url"]', { property: 'og:url' }, seo.canonicalUrl);
   upsertMeta('meta[property="og:title"]', { property: 'og:title' }, seo.title);
   upsertMeta('meta[property="og:description"]', { property: 'og:description' }, seo.description);
   if (seo.socialImage) {
     upsertMeta('meta[property="og:image"]', { property: 'og:image' }, seo.socialImage);
+    upsertMeta(
+      'meta[property="og:image:secure_url"]',
+      { property: 'og:image:secure_url' },
+      seo.socialImage
+    );
     upsertMeta('meta[property="og:image:alt"]', { property: 'og:image:alt' }, seo.socialImageAlt);
+    if (seo.socialImageType) {
+      upsertMeta(
+        'meta[property="og:image:type"]',
+        { property: 'og:image:type' },
+        seo.socialImageType
+      );
+    } else {
+      removeMeta('meta[property="og:image:type"]');
+    }
+    if (seo.socialImageWidth && seo.socialImageHeight) {
+      upsertMeta(
+        'meta[property="og:image:width"]',
+        { property: 'og:image:width' },
+        String(seo.socialImageWidth)
+      );
+      upsertMeta(
+        'meta[property="og:image:height"]',
+        { property: 'og:image:height' },
+        String(seo.socialImageHeight)
+      );
+    } else {
+      removeMeta('meta[property="og:image:width"]');
+      removeMeta('meta[property="og:image:height"]');
+    }
   }
 
   // Twitter / X tags
   upsertMeta('meta[name="twitter:card"]', { name: 'twitter:card' }, 'summary_large_image');
+  upsertMeta('meta[name="twitter:url"]', { name: 'twitter:url' }, seo.canonicalUrl);
   upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title' }, seo.title);
   upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description' }, seo.description);
+  upsertMeta('meta[name="twitter:creator"]', { name: 'twitter:creator' }, '@0x_HimanshuX');
   if (seo.socialImage) {
     upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image' }, seo.socialImage);
     upsertMeta('meta[name="twitter:image:alt"]', { name: 'twitter:image:alt' }, seo.socialImageAlt);

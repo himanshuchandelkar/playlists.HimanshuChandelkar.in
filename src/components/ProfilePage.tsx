@@ -109,7 +109,7 @@ export const ProfilePage: React.FC = () => {
 
   const tagline = curator.profileTagline?.trim() || 'Student';
   const location = curator.location?.trim() || 'Betul, Madhya Pradesh, India';
-  const contactEmail = curator.contactEmail?.trim() || 'Direct@Himanshuchandelkar.in';
+  const contactEmail = curator.contactEmail?.trim() || 'direct@himanshuchandelkar.in';
   const websiteHref = curator.websiteUrl?.trim()
     ? sanitizeExternalUrl(curator.websiteUrl)
     : '';

@@ -10,6 +10,7 @@ import {
   buildSitemapXml,
   escapeHtml,
   getCanonicalOrigin,
+  getNormalizedDomain,
   resolveRouteSeo,
   safeJsonLdStringify,
 } from './seo';
@@ -17,10 +18,10 @@ import {
 const FALLBACK_CURATOR_DEFAULTS = {
   profileTagline: 'Student',
   location: 'Betul, Madhya Pradesh, India',
-  contactEmail: 'Direct@Himanshuchandelkar.in',
+  contactEmail: 'direct@himanshuchandelkar.in',
   websiteUrl: 'https://himanshuchandelkar.in',
-  instagramUrl: 'https://www.instagram.com/',
-  linkedinUrl: 'https://www.linkedin.com/',
+  instagramUrl: 'https://www.instagram.com/himanshuchandelkar',
+  linkedinUrl: 'https://www.linkedin.com/in/himanshuchandelkar',
 };
 
 function loadLiveSiteConfig(rootDir: string): SiteConfig | null {
@@ -53,6 +54,10 @@ function replaceOrInsertTag(
     return html.replace(pattern, () => replacement);
   }
   return html.replace('</head>', () => `    ${replacement}\n  </head>`);
+}
+
+function removeTag(html: string, pattern: RegExp): string {
+  return html.replace(pattern, '');
 }
 
 function renderRouteHtml(baseHtml: string, seo: RouteSeoBundle, domainName: string): string {
@@ -117,11 +122,45 @@ function renderRouteHtml(baseHtml: string, seo: RouteSeoBundle, domainName: stri
   );
   out = replaceOrInsertTag(
     out,
+    /<meta\s+property=["']og:image:secure_url["'][\s\S]*?\/>/i,
+    `<meta property="og:image:secure_url" content="${escapeHtml(seo.socialImage)}" />`
+  );
+  if (seo.socialImageType) {
+    out = replaceOrInsertTag(
+      out,
+      /<meta\s+property=["']og:image:type["'][\s\S]*?\/>/i,
+      `<meta property="og:image:type" content="${escapeHtml(seo.socialImageType)}" />`
+    );
+  } else {
+    out = removeTag(out, /\s*<meta\s+property=["']og:image:type["'][\s\S]*?\/>/gi);
+  }
+  if (seo.socialImageWidth && seo.socialImageHeight) {
+    out = replaceOrInsertTag(
+      out,
+      /<meta\s+property=["']og:image:width["'][\s\S]*?\/>/i,
+      `<meta property="og:image:width" content="${seo.socialImageWidth}" />`
+    );
+    out = replaceOrInsertTag(
+      out,
+      /<meta\s+property=["']og:image:height["'][\s\S]*?\/>/i,
+      `<meta property="og:image:height" content="${seo.socialImageHeight}" />`
+    );
+  } else {
+    out = removeTag(out, /\s*<meta\s+property=["']og:image:width["'][\s\S]*?\/>/gi);
+    out = removeTag(out, /\s*<meta\s+property=["']og:image:height["'][\s\S]*?\/>/gi);
+  }
+  out = replaceOrInsertTag(
+    out,
     /<meta\s+property=["']og:image:alt["'][\s\S]*?\/>/i,
     `<meta property="og:image:alt" content="${escapeHtml(seo.socialImageAlt)}" />`
   );
 
   // Twitter / X social cards
+  out = replaceOrInsertTag(
+    out,
+    /<meta\s+name=["']twitter:url["'][\s\S]*?\/>/i,
+    `<meta name="twitter:url" content="${escapeHtml(seo.canonicalUrl)}" />`
+  );
   out = replaceOrInsertTag(
     out,
     /<meta\s+name=["']twitter:title["'][\s\S]*?\/>/i,
@@ -141,6 +180,11 @@ function renderRouteHtml(baseHtml: string, seo: RouteSeoBundle, domainName: stri
     out,
     /<meta\s+name=["']twitter:image:alt["'][\s\S]*?\/>/i,
     `<meta name="twitter:image:alt" content="${escapeHtml(seo.socialImageAlt)}" />`
+  );
+  out = replaceOrInsertTag(
+    out,
+    /<meta\s+name=["']twitter:creator["'][\s\S]*?\/>/i,
+    `<meta name="twitter:creator" content="@0x_HimanshuX" />`
   );
 
   // Schema.org JSON-LD block
@@ -192,7 +236,7 @@ export function viteAutoSeoPlugin(): Plugin {
 
       const baseHtml = fs.readFileSync(baseIndexPath, 'utf-8');
       const origin = getCanonicalOrigin(config);
-      const domainName = config.brand.domainName || 'spotify.HimanshuChandelkar.in';
+      const domainName = getNormalizedDomain(config);
       const visiblePlaylists = config.playlists.filter((p) => p.visible);
 
       // 1. Prerender Home (dist/index.html)

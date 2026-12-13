@@ -18,7 +18,7 @@ export const PRESET_ARTWORK = [
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
   version: 1,
   brand: {
-    domainName: 'spotify.HimanshuChandelkar.in',
+    domainName: 'spotify.himanshuchandelkar.in',
     logoUrl: '',
     curatorName: 'Himanshu Chandelkar',
     curatorRole: 'Playlist Curator',
@@ -30,7 +30,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     curatorAvatarUrl: 'https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb',
     headerCtaLabel: 'Open Spotify',
     headerCtaUrl: 'https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi',
-    footerCopyright: '© 2026 spotify.HimanshuChandelkar.in — Curated Sound Archive',
+    footerCopyright: '© 2026 spotify.himanshuchandelkar.in — Curated Sound Archive',
     footerSubline: 'Updated weekly from the listening room.',
   },
   hero: {
@@ -54,7 +54,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       {
         id: 'btn_hero_share',
         label: 'Copy Hub Link',
-        url: 'https://spotify.HimanshuChandelkar.in',
+        url: 'https://spotify.himanshuchandelkar.in',
         icon: 'share',
         variant: 'subtle',
         actionType: 'copy_url',
@@ -63,7 +63,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       {
         id: 'btn_3d34798c',
         label: 'Visit Main site',
-        url: 'https://HimanshuChandelkar.in',
+        url: 'https://himanshuchandelkar.in',
         icon: 'external',
         variant: 'subtle',
         actionType: 'link',
@@ -79,10 +79,10 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     connectSubtext: 'Reach out directly via email or follow along on Spotify, Instagram, and LinkedIn.',
     profileTagline: 'Student',
     location: 'Betul, Madhya Pradesh, India',
-    contactEmail: 'Direct@Himanshuchandelkar.in',
+    contactEmail: 'direct@himanshuchandelkar.in',
     websiteUrl: 'https://himanshuchandelkar.in',
-    instagramUrl: 'https://www.instagram.com/',
-    linkedinUrl: 'https://www.linkedin.com/',
+    instagramUrl: 'https://www.instagram.com/himanshuchandelkar',
+    linkedinUrl: 'https://www.linkedin.com/in/himanshuchandelkar',
     socialButtons: [
       {
         id: 'btn_soc_spotify',
@@ -96,7 +96,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       {
         id: 'btn_soc_website',
         label: 'HimanshuChandelkar.in',
-        url: 'https://HimanshuChandelkar.in',
+        url: 'https://himanshuchandelkar.in',
         icon: 'globe',
         variant: 'subtle',
         actionType: 'link',

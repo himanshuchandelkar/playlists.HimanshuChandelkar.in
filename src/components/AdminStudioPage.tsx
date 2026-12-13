@@ -2143,7 +2143,7 @@ export const AdminStudioPage: React.FC = () => {
                         curator: { ...prev.curator, contactEmail: e.target.value },
                       }))
                     }
-                    placeholder="Direct@Himanshuchandelkar.in"
+                    placeholder="direct@himanshuchandelkar.in"
                     className="w-full h-11 px-3.5 rounded-lg border border-zinc-800 bg-[#0A0A0D] text-sm text-white placeholder:text-zinc-600"
                   />
                 </div>

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "brand": {
-    "domainName": "spotify.HimanshuChandelkar.in",
+    "domainName": "spotify.himanshuchandelkar.in",
     "logoUrl": "",
     "curatorName": "Himanshu Chandelkar",
     "curatorRole": "Playlist Curator",
@@ -13,7 +13,7 @@
     "curatorAvatarUrl": "https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb",
     "headerCtaLabel": "Open Spotify",
     "headerCtaUrl": "https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi",
-    "footerCopyright": "© 2026 spotify.HimanshuChandelkar.in — Curated Sound Archive",
+    "footerCopyright": "© 2026 spotify.himanshuchandelkar.in — Curated Sound Archive",
     "footerSubline": "Updated weekly from the listening room."
   },
   "hero": {
@@ -27,7 +27,7 @@
       {
         "id": "btn_hero_explore",
         "label": "Explore Tracklists",
-        "url": "https://spotify.HimanshuChandelkar.in/playlists",
+        "url": "https://spotify.himanshuchandelkar.in/playlists",
         "icon": "headphones",
         "variant": "accent",
         "actionType": "featured_drawer",
@@ -36,7 +36,7 @@
       {
         "id": "btn_hero_share",
         "label": "Copy Hub Link",
-        "url": "https://spotify.HimanshuChandelkar.in",
+        "url": "https://spotify.himanshuchandelkar.in",
         "icon": "share",
         "variant": "subtle",
         "actionType": "copy_url",
@@ -45,7 +45,7 @@
       {
         "id": "btn_3d34798c",
         "label": "Visit Main site",
-        "url": "https://HimanshuChandelkar.in",
+        "url": "https://himanshuchandelkar.in",
         "icon": "external",
         "variant": "subtle",
         "actionType": "link",
@@ -61,10 +61,10 @@
     "connectSubtext": "Jump straight into the Spotify profile, request a mood edition, or share this hub.",
     "profileTagline": "Student",
     "location": "Betul, Madhya Pradesh, India",
-    "contactEmail": "Direct@Himanshuchandelkar.in",
+    "contactEmail": "direct@himanshuchandelkar.in",
     "websiteUrl": "https://himanshuchandelkar.in",
-    "instagramUrl": "https://www.instagram.com/Himanshuchandelkar",
-    "linkedinUrl": "https://www.linkedin.com/In/Himanshuchandelkar",
+    "instagramUrl": "https://www.instagram.com/himanshuchandelkar",
+    "linkedinUrl": "https://www.linkedin.com/in/himanshuchandelkar",
     "socialButtons": [
       {
         "id": "btn_soc_spotify",
@@ -78,7 +78,7 @@
       {
         "id": "btn_soc_website",
         "label": "HimanshuChandelkar.in",
-        "url": "https://HimanshuChandelkar.in",
+        "url": "https://himanshuchandelkar.in",
         "icon": "globe",
         "variant": "subtle",
         "actionType": "link",
