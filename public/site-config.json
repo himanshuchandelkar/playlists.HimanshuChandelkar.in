@@ -1,7 +1,7 @@
 {
   "version": 1,
   "brand": {
-    "domainName": "spotify.himanshuchandelkar.in",
+    "domainName": "spotify.HimanshuChandelkar.in",
     "logoUrl": "",
     "curatorName": "Himanshu Chandelkar",
     "curatorRole": "Playlist Curator",
@@ -13,21 +13,21 @@
     "curatorAvatarUrl": "https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb",
     "headerCtaLabel": "Open Spotify",
     "headerCtaUrl": "https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi",
-    "footerCopyright": "© 2026 spotify.himanshuchandelkar.in — Curated Sound Archive",
+    "footerCopyright": "© 2026 spotify.HimanshuChandelkar.in — Curated Sound Archive",
     "footerSubline": "Updated weekly from the listening room."
   },
   "hero": {
     "kicker": "Updated Weekly",
     "headlineLead": "Playlists built for",
     "headlineItalic": "late hours.",
-    "subheadline": "A hand-picked rotation of late-night favorites, unfiltered vibes, and high-energy tracks—synced straight from Spotify.",
+    "subheadline": "A compact, evolving rotation of late-night soundscapes and deep focus tracks. Quality over volume—updated whenever something worth sharing drops.",
     "heroImageUrl": "/assets/hero_music_studio_1794590606487-DxlthElx.jpg",
     "heroImageCaption": "Listening Room ",
     "actionButtons": [
       {
         "id": "btn_hero_explore",
         "label": "Explore Tracklists",
-        "url": "https://spotify.himanshuchandelkar.in/playlists",
+        "url": "https://spotify.HimanshuChandelkar.in/playlists",
         "icon": "headphones",
         "variant": "accent",
         "actionType": "featured_drawer",
@@ -36,7 +36,7 @@
       {
         "id": "btn_hero_share",
         "label": "Copy Hub Link",
-        "url": "https://spotify.himanshuchandelkar.in",
+        "url": "https://spotify.HimanshuChandelkar.in",
         "icon": "share",
         "variant": "subtle",
         "actionType": "copy_url",
@@ -45,7 +45,7 @@
       {
         "id": "btn_3d34798c",
         "label": "Visit Main site",
-        "url": "https://himanshuchandelkar.in",
+        "url": "https://HimanshuChandelkar.in",
         "icon": "external",
         "variant": "subtle",
         "actionType": "link",
@@ -61,10 +61,10 @@
     "connectSubtext": "Jump straight into the Spotify profile, request a mood edition, or share this hub.",
     "profileTagline": "Student",
     "location": "Betul, Madhya Pradesh, India",
-    "contactEmail": "direct@himanshuchandelkar.in",
+    "contactEmail": "Direct@Himanshuchandelkar.in",
     "websiteUrl": "https://himanshuchandelkar.in",
-    "instagramUrl": "https://www.instagram.com/himanshuchandelkar",
-    "linkedinUrl": "https://www.linkedin.com/in/himanshuchandelkar",
+    "instagramUrl": "https://www.instagram.com/Himanshuchandelkar",
+    "linkedinUrl": "https://www.linkedin.com/In/Himanshuchandelkar",
     "socialButtons": [
       {
         "id": "btn_soc_spotify",
@@ -78,7 +78,7 @@
       {
         "id": "btn_soc_website",
         "label": "HimanshuChandelkar.in",
-        "url": "https://himanshuchandelkar.in",
+        "url": "https://HimanshuChandelkar.in",
         "icon": "globe",
         "variant": "subtle",
         "actionType": "link",
@@ -90,7 +90,7 @@
     "accentColor": "#1DB954",
     "faviconUrl": "",
     "layoutMode": "bento",
-    "marqueeText": "Sleepless Melodies · POV: Missing Her At 3Am · Vibes · Manifesting Her · Punjabi Heat",
+    "marqueeText": "Midnight Drive · Analog Soul · Concrete Synth · Dawn Acoustic",
     "showMarquee": true,
     "showStats": true,
     "showCuratorSection": true,
@@ -113,25 +113,11 @@
       "customButtons": [],
       "tracks": [
         {
-          "id": "tr_75effde3",
-          "title": "Aankhein",
-          "artist": "Navjot Ahuja",
-          "duration": "5:15",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0Y0qi12uVrC1aTvZ0edihf"
-        },
-        {
           "id": "tr_13e2dfc5",
           "title": "Sirf Tum",
           "artist": "Darshan Raval, Youngveer",
           "duration": "3:43",
           "spotifyTrackUrl": "https://open.spotify.com/track/002bbcLaFvPK9NatMZJzLI"
-        },
-        {
-          "id": "tr_df4c45ef",
-          "title": "Kaise Kahoon",
-          "artist": "Prateeksha Srivastava, Trosk, Akarsh Shetty",
-          "duration": "2:48",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6qlZ1V2PSqcS7QrdJ6GpH0"
         },
         {
           "id": "tr_fbc3ba89",
@@ -141,11 +127,11 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/0TZYCYJyaJJivCPlQ43I9N"
         },
         {
-          "id": "tr_9ea8b59b",
-          "title": "SAAWALI",
-          "artist": "Saahel",
-          "duration": "2:40",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4Fr72bmq08t2mL0Ad66i03"
+          "id": "tr_75effde3",
+          "title": "Aankhein",
+          "artist": "Navjot Ahuja",
+          "duration": "5:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0Y0qi12uVrC1aTvZ0edihf"
         },
         {
           "id": "tr_311cbcd5",
@@ -162,18 +148,18 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/5smEWOM2zbcvTi9J7xR53q"
         },
         {
+          "id": "tr_df4c45ef",
+          "title": "Kaise Kahoon",
+          "artist": "Prateeksha Srivastava, Trosk, Akarsh Shetty",
+          "duration": "2:48",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6qlZ1V2PSqcS7QrdJ6GpH0"
+        },
+        {
           "id": "tr_13f7b87a",
           "title": "Mulaqatein",
           "artist": "Prateeksha Srivastava, Akarsh Shetty",
           "duration": "4:03",
           "spotifyTrackUrl": "https://open.spotify.com/track/2zbpyEEnlgyY1lVWjt1NOM"
-        },
-        {
-          "id": "tr_57f72d97",
-          "title": "Naal Naal Ve",
-          "artist": "Darshan Raval, Suvarna Tiwari",
-          "duration": "3:07",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5aUOygL3OxeuSfpDXkUcVf"
         },
         {
           "id": "tr_094b1be5",
@@ -202,20 +188,6 @@
           "artist": "Darshan Raval, Simran Choudhary, Youngveer",
           "duration": "3:06",
           "spotifyTrackUrl": "https://open.spotify.com/track/7xbRQfVgKHGyp5grJErFop"
-        },
-        {
-          "id": "tr_c6fef1ad",
-          "title": "Chann (Ranjha Jogiya [From \"Udta Teer\"])",
-          "artist": "Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya",
-          "duration": "3:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2"
-        },
-        {
-          "id": "tr_70268b74",
-          "title": "Jaadu",
-          "artist": "Darshan Raval, Youngveer",
-          "duration": "3:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1naQotUFUSddNWbGsd6kRi"
         },
         {
           "id": "tr_aa5662d7",
@@ -300,6 +272,34 @@
           "artist": "Pritam, KK, Sayeed Quadri",
           "duration": "5:41",
           "spotifyTrackUrl": "https://open.spotify.com/track/5WncH5iZ5GFlnXm7jKEXVP"
+        },
+        {
+          "id": "tr_c794bb7e",
+          "title": "Love Language",
+          "artist": "Sanjay Bohidar",
+          "duration": "3:14",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0cg9HWoJSJCylzxT9nI9Ym"
+        },
+        {
+          "id": "tr_ae718f22",
+          "title": "Kaise Banu",
+          "artist": "Taaruk Raina",
+          "duration": "2:54",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4L0bU9ecxMP6U6o0ZnPyCt"
+        },
+        {
+          "id": "tr_918c4249",
+          "title": "Meri Saansein",
+          "artist": "Aditya Rikhari, Ravator, Rauhan Malik",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1DgdyYtZjfmBOxLuDLHXyH"
+        },
+        {
+          "id": "tr_94a08517",
+          "title": "Raaz Aankhein Teri (From \"Raaz Reboot\")",
+          "artist": "Arijit Singh",
+          "duration": "4:51",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3bfEOwtNn8sr7rUaKCmQXR"
         }
       ]
     },
@@ -507,6 +507,13 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/0Y21NIdWYMo3B3iIiJ3g25"
         },
         {
+          "id": "tr_e4a40859",
+          "title": "aao naa",
+          "artist": "Vanshh",
+          "duration": "3:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/77wRP6W4XZ5rEP9U1mnBjX"
+        },
+        {
           "id": "tr_22fb219b",
           "title": "Ghar",
           "artist": "Amrit",
@@ -645,6 +652,20 @@
           "artist": "Faheem Abdullah, Rauhan Malik, Amir Ameer",
           "duration": "3:44",
           "spotifyTrackUrl": "https://open.spotify.com/track/1hlbywc8Jhl1FFqJxAMabE"
+        },
+        {
+          "id": "tr_aa9488da",
+          "title": "Meri Saansein",
+          "artist": "Aditya Rikhari, Ravator, Rauhan Malik",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1DgdyYtZjfmBOxLuDLHXyH"
+        },
+        {
+          "id": "tr_48c3c906",
+          "title": "Khayalon Mein",
+          "artist": "RIJJJ, trapthatflow",
+          "duration": "5:19",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4Mhl7JRldlAY7hGPp3k274"
         }
       ]
     },
@@ -656,7 +677,7 @@
       "year": "2026",
       "description": "If you know,you know. If you don’t, just press play",
       "curatorNote": "Synced directly from Spotify (Public playlist).",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8469b07d62bddfc33c1e80ec98",
+      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8469b07d62bddfc33c1e80ec98",
       "spotifyUrl": "https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89",
       "featured": false,
       "visible": true,
@@ -997,6 +1018,34 @@
           "artist": "Mithoon, Arijit Singh, Manoj Muntashir",
           "duration": "5:05",
           "spotifyTrackUrl": "https://open.spotify.com/track/03hJuEQpEQERrHpjcXKWzJ"
+        },
+        {
+          "id": "tr_f3b03ced",
+          "title": "Qasme",
+          "artist": "rohh, Mr. Doss",
+          "duration": "2:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6YB33jnfmeILkLx5p9vxqP"
+        },
+        {
+          "id": "tr_f299519c",
+          "title": "Andaaz e Karam",
+          "artist": "Madhur Sharma, Moin, ER",
+          "duration": "7:17",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0qheD9ZwdmVKu5ktHXFbb0"
+        },
+        {
+          "id": "tr_c0195c91",
+          "title": "reha",
+          "artist": "Vanshh",
+          "duration": "3:44",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0TZYCYJyaJJivCPlQ43I9N"
+        },
+        {
+          "id": "tr_e247987d",
+          "title": "Zeher",
+          "artist": "Praagya, JVSTSAYIN",
+          "duration": "3:06",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5RllatX32881vD4af0SgUl"
         }
       ]
     },
@@ -1055,6 +1104,13 @@
           "artist": "Navjot Ahuja",
           "duration": "4:56",
           "spotifyTrackUrl": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN"
+        },
+        {
+          "id": "tr_5c6260cf",
+          "title": "Nazr-E-Karam (From \"Between Distances\")",
+          "artist": "Aditya Rikhari, Shreya Ghoshal, Ravator",
+          "duration": "3:57",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5n1z4byTO4NyGCMipY1zeq"
         },
         {
           "id": "tr_d4c8eb7b",
@@ -1125,13 +1181,6 @@
           "artist": "Javed Ali",
           "duration": "5:38",
           "spotifyTrackUrl": "https://open.spotify.com/track/2tva3nN2kQhBjHMC7Zlty6"
-        },
-        {
-          "id": "tr_b75857ab",
-          "title": "Khayalon Mein",
-          "artist": "RIJJJ, trapthatflow",
-          "duration": "5:19",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4Mhl7JRldlAY7hGPp3k274"
         },
         {
           "id": "tr_ba654593",
@@ -1209,6 +1258,20 @@
           "artist": "Pritam, KK, Sayeed Quadri",
           "duration": "5:41",
           "spotifyTrackUrl": "https://open.spotify.com/track/5WncH5iZ5GFlnXm7jKEXVP"
+        },
+        {
+          "id": "tr_517bcb68",
+          "title": "O Sanam",
+          "artist": "Akhil Sachdeva",
+          "duration": "4:25",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7HuuShTJs1tf6rFLDElyik"
+        },
+        {
+          "id": "tr_77f28d61",
+          "title": "Adaayein",
+          "artist": "Tanay Patre",
+          "duration": "2:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7yAT3kGhbqgEmwA4XcYClz"
         }
       ],
       "slug": ""
@@ -1221,7 +1284,7 @@
       "year": "2026",
       "description": "Unmatched energy, hard beats, and top-tier Punjabi hits. Handle with care.",
       "curatorNote": "Synced directly from Spotify (Public playlist).",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
       "spotifyUrl": "https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X",
       "featured": false,
       "visible": true,
@@ -1289,6 +1352,135 @@
           "artist": "Karan Aujla, Ikky",
           "duration": "3:20",
           "spotifyTrackUrl": "https://open.spotify.com/track/1jjmRJyc4A8bzH9PlLQdG3"
+        }
+      ]
+    },
+    {
+      "id": "pl_sp_7J1MaeQsUEsQVBMmc9cTcU",
+      "title": "FUNK THE RULES",
+      "slug": "funk-the-rules",
+      "category": "Genre",
+      "mood": "Funk",
+      "year": "2026",
+      "description": "Heavy bass, zero filter. Turn it up.",
+      "curatorNote": "Synced directly from Spotify (Public playlist).",
+      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020f2769981df15fc27044d428ab67616d00001e021c36f08e93828ae8ab98c5a5ab67616d00001e02471c1ef7573c4e3e46735975ab67616d00001e028f9c4a526f74962d4e98cb12",
+      "spotifyUrl": "https://open.spotify.com/playlist/7J1MaeQsUEsQVBMmc9cTcU",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_639ded20",
+          "title": "EASY MONEY",
+          "artist": "dvspair",
+          "duration": "1:44",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2o3sBRNGY3WpPMbuQBeMN6"
+        },
+        {
+          "id": "tr_f818f186",
+          "title": "pursuit - super slowed",
+          "artist": "isq",
+          "duration": "2:04",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1iUcqWuTFgIteSnAItMMr0"
+        },
+        {
+          "id": "tr_e0902293",
+          "title": "pyro - super slowed",
+          "artist": "ZERTAL",
+          "duration": "1:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3fmFjQWmEivvmHI0fgfbL1"
+        },
+        {
+          "id": "tr_b5648a6f",
+          "title": "ACIDTEKK - Slowed",
+          "artist": "HELLBLADE, MATORO",
+          "duration": "2:04",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0Dy7WZUD2fKHMNcksOhwV8"
+        },
+        {
+          "id": "tr_0d696cda",
+          "title": "LOW EFFORT",
+          "artist": "dvspair, CHERIZEM",
+          "duration": "1:19",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1powfkucT8JOQ5r37pD4Wu"
+        },
+        {
+          "id": "tr_b1286455",
+          "title": "addiction",
+          "artist": "LONOWN, Asenssia",
+          "duration": "3:28",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2T3vYzsy7BuHDR8bhwxyIp"
+        },
+        {
+          "id": "tr_d4b97503",
+          "title": "TURAN - Super Slowed",
+          "artist": "ASTXR, MC ETERNA",
+          "duration": "2:17",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7sU4IQXzWHNulFC3uN5V8y"
+        },
+        {
+          "id": "tr_f43c5bbf",
+          "title": "pussypodium - Slowed",
+          "artist": "akiaura, LONOWN",
+          "duration": "3:31",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7HIbewxNvNHNfn8QMDh6WS"
+        },
+        {
+          "id": "tr_9de66ac9",
+          "title": "smezir_2 - Slowed",
+          "artist": "ilyhiryu",
+          "duration": "3:59",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4ExwU40qYoWqamnyid9rXH"
+        },
+        {
+          "id": "tr_b9dd0a21",
+          "title": "pulsebreaker",
+          "artist": "OTVphonk, ZERTAL",
+          "duration": "1:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2c2g8f4fMNA3gnSDcrX5OD"
+        },
+        {
+          "id": "tr_42e5c18f",
+          "title": "discipline - Slowed",
+          "artist": "HELLBLADE",
+          "duration": "1:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1iVvOJIrgaF3LjW0YI5cLt"
+        },
+        {
+          "id": "tr_c709a118",
+          "title": "g0dd4mn",
+          "artist": "KILL0",
+          "duration": "1:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7C4hfgFXJlW5sUhssgcSah"
+        },
+        {
+          "id": "tr_703397f8",
+          "title": "Farben - Hardtekk Version - Super Slowed",
+          "artist": "Akureme, Atash",
+          "duration": "2:27",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1WgGDGOfdd0Z8fakuWN9Yw"
+        },
+        {
+          "id": "tr_2e9a7612",
+          "title": "byebye.wav - Super Slowed",
+          "artist": "SXCREDMANE",
+          "duration": "2:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4bZhRqQIWRMUqb4igQsIjG"
+        },
+        {
+          "id": "tr_4f22089d",
+          "title": "TRIGGER - Slowed",
+          "artist": "dvspair",
+          "duration": "1:55",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3TZ1jEEuTWaEwNbQtXpndw"
+        },
+        {
+          "id": "tr_733298d4",
+          "title": "GODMODE",
+          "artist": "gef7est, Plur",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2lbNQ6JpyDOtpFdPYioT1J"
         }
       ]
     }
