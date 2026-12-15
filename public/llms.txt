@@ -1,6 +1,6 @@
 # Himanshu Chandelkar — Curated Spotify Playlists
 
-> Official Spotify playlist archive curated by Himanshu Chandelkar (Playlist Curator · Betul, Madhya Pradesh, India) at https://spotify.himanshuchandelkar.in/. 5 public playlists (159 sequenced tracks) with full tracklists and direct Spotify links.
+> Official Spotify playlist archive curated by Himanshu Chandelkar (Playlist Curator · Betul, Madhya Pradesh, India) at https://spotify.himanshuchandelkar.in/. 6 public playlists (184 sequenced tracks) with full tracklists and direct Spotify links.
 
 ## Curator Identity
 - Name: Himanshu Chandelkar
@@ -12,11 +12,12 @@
 - Direct Email: direct@himanshuchandelkar.in
 
 ## Curated Spotify Playlists
-- [Sleepless Melodies](https://spotify.himanshuchandelkar.in/playlist/sleepless-melodies) ([Spotify](https://open.spotify.com/playlist/7CvcPA6aLlHwKaJyhx2GFq)) — 27 tracks (1h 32m). songs to keep you company until morning. Key artists: Darshan Raval, Youngveer, Prateeksha Srivastava, Akarsh Shetty, Pritam, KK.
-- [POV: Missing Her At 3Am](https://spotify.himanshuchandelkar.in/playlist/pov-missing-her-at-3am) ([Spotify](https://open.spotify.com/playlist/2A43QHqniMRnRXx6Z9JrAG)) — 47 tracks (2h 35m). it’s 3:00 am, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. slow hindi indie, soft urdu acoustics, and late-night longing. Key artists: Suyash, AviVerse, Avinash Kumar, Abhishek Shukla, ABS, Danny.
-- [Vibes](https://spotify.himanshuchandelkar.in/playlist/vibes) ([Spotify](https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89)) — 48 tracks (2h 58m). If you know,you know. If you don’t, just press play. Key artists: Arijit Singh, Darshan Raval, Asim Azhar, Jubin Nautiyal, Badshah, Pritam.
-- [Manifesting Her](https://spotify.himanshuchandelkar.in/playlist/manifesting-her) ([Spotify](https://open.spotify.com/playlist/16BUVUBOv3Fn7UFvVWYOYL)) — 28 tracks (1h 54m). she doesn’t know it yet, but she’s mine. Key artists: Arijit Singh, Abhijeet Srivastava, Shayra Apoorva, Vishal Mishra, Sachin-Jigar, Amitabh Bhattacharya.
+- [Sleepless Melodies](https://spotify.himanshuchandelkar.in/playlist/sleepless-melodies) ([Spotify](https://open.spotify.com/playlist/7CvcPA6aLlHwKaJyhx2GFq)) — 27 tracks (1h 33m). songs to keep you company until morning. Key artists: Darshan Raval, Youngveer, Prateeksha Srivastava, Akarsh Shetty, Pritam, KK.
+- [POV: Missing Her At 3Am](https://spotify.himanshuchandelkar.in/playlist/pov-missing-her-at-3am) ([Spotify](https://open.spotify.com/playlist/2A43QHqniMRnRXx6Z9JrAG)) — 50 tracks (2h 46m). it’s 3:00 am, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. slow hindi indie, soft urdu acoustics, and late-night longing. Key artists: Suyash, AviVerse, Avinash Kumar, Abhishek Shukla, ABS, Aditya Rikhari.
+- [Vibes](https://spotify.himanshuchandelkar.in/playlist/vibes) ([Spotify](https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89)) — 52 tracks (3h 15m). If you know,you know. If you don’t, just press play. Key artists: Arijit Singh, Darshan Raval, Asim Azhar, Jubin Nautiyal, Badshah, Pritam.
+- [Manifesting Her](https://spotify.himanshuchandelkar.in/playlist/manifesting-her) ([Spotify](https://open.spotify.com/playlist/16BUVUBOv3Fn7UFvVWYOYL)) — 30 tracks (2h 0m). she doesn’t know it yet, but she’s mine. Key artists: Arijit Singh, Abhijeet Srivastava, Shayra Apoorva, Vishal Mishra, Sachin-Jigar, Amitabh Bhattacharya.
 - [Punjabi Heat](https://spotify.himanshuchandelkar.in/playlist/punjabi-heat) ([Spotify](https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X)) — 9 tracks (26m). Unmatched energy, hard beats, and top-tier Punjabi hits. Handle with care. Key artists: Karan Aujla, Parmish Verma, Starboy X, Amrinder Gill, Raj Ranjodh, Dr Zeus.
+- [FUNK THE RULES](https://spotify.himanshuchandelkar.in/playlist/funk-the-rules) ([Spotify](https://open.spotify.com/playlist/7J1MaeQsUEsQVBMmc9cTcU)) — 16 tracks (36m). Heavy bass, zero filter. Turn it up. Key artists: dvspair, ZERTAL, HELLBLADE, LONOWN, isq, MATORO.
 
 ## Machine-Readable Indexes
 - [Full Tracklists & AI Context](https://spotify.himanshuchandelkar.in/llms-full.txt): Complete song-by-song tracklists, artists, durations, and Spotify links for every playlist.

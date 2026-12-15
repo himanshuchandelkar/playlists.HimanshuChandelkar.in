@@ -108,7 +108,8 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     accentColor: '#1DB954',
     faviconUrl: '',
     layoutMode: 'bento',
-    marqueeText: 'Sleepless Melodies · POV: Missing Her At 3Am · Vibes · Manifesting Her · Punjabi Heat',
+    marqueeText:
+      'Sleepless Melodies · POV: Missing Her At 3Am · Vibes · Manifesting Her · Punjabi Heat · FUNK THE RULES',
     showMarquee: true,
     showStats: true,
     showCuratorSection: true,
