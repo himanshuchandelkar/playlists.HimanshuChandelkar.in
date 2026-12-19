@@ -5,6 +5,7 @@ import { ActionButton, Playlist } from '../types/site';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
 import { DEFAULT_PLAYLIST_CATEGORIES, resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath } from '../utils/playlistSlug';
+import { AmbientGlowCard } from './AmbientGlowCard';
 import { IconGlyph } from './IconGlyph';
 import { ResilientImage } from './ResilientImage';
 import { ShowcaseHeader } from './ShowcaseHeader';
@@ -703,11 +704,19 @@ export const ShowcasePage: React.FC = () => {
                   filteredPlaylists.length >= 2;
                 const runtime = formatTotalDuration(playlist.tracks.map((t) => t.duration));
 
+                const isCardActive = Boolean(playlist.featured || activePlaylistId === playlist.id);
+
                 return (
-                  <article
+                  <AmbientGlowCard
                     key={playlist.id}
-                    className={`group rounded-2xl border border-zinc-800/90 bg-[#111113] overflow-hidden flex flex-col transition-colors duration-200 hover:border-zinc-700 ${
-                      isBentoLead ? 'md:col-span-2 lg:col-span-2' : ''
+                    coverUrl={playlist.coverUrl}
+                    fallbackHex={accent}
+                    persistentGlow={isCardActive}
+                    wrapperClassName={isBentoLead ? 'md:col-span-2 lg:col-span-2' : ''}
+                    className={`rounded-2xl border bg-[#111113] overflow-hidden flex flex-col transition-colors duration-200 ${
+                      isCardActive
+                        ? 'border-zinc-700/90'
+                        : 'border-zinc-800/90 group-hover:border-zinc-700/80'
                     }`}
                   >
                     {/* Cover Artwork Frame */}
@@ -828,7 +837,7 @@ export const ShowcasePage: React.FC = () => {
                         ))}
                       </div>
                     </div>
-                  </article>
+                  </AmbientGlowCard>
                 );
               })}
             </div>

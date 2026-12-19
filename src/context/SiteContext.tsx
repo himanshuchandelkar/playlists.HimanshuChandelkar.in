@@ -4,6 +4,7 @@ import { AdminAuthRecord, SiteConfig } from '../types/site';
 import { sha256Hex } from '../utils/crypto';
 import { DEFAULT_FAVICON_URL, detectFaviconMime, sanitizeFaviconUrl } from '../utils/favicon';
 import { syncDocumentSeo } from '../utils/seo';
+import { isSpotifyRedirectPath } from '../utils/spotifyRedirect';
 
 const SITE_STORAGE_KEY = 'smd_site_config_v1';
 const AUTH_STORAGE_KEY = 'smd_admin_auth_v1';
@@ -15,7 +16,14 @@ const DEFAULT_PASSWD = 'spotify123';
 export type AppRoute = string;
 
 export interface ParsedRoute {
-  page: 'home' | 'playlists' | 'playlist_detail' | 'profile' | 'adminlogin' | 'admin';
+  page:
+    | 'home'
+    | 'playlists'
+    | 'playlist_detail'
+    | 'profile'
+    | 'spotify_redirect'
+    | 'adminlogin'
+    | 'admin';
   slug?: string;
 }
 
@@ -23,6 +31,7 @@ export function parseAppRoute(pathname: string): ParsedRoute {
   const clean = pathname.replace(/\/+$/, '') || '/';
   if (clean === '/adminlogin') return { page: 'adminlogin' };
   if (clean === '/admin') return { page: 'admin' };
+  if (isSpotifyRedirectPath(clean)) return { page: 'spotify_redirect' };
   if (clean === '/about' || clean === '/profile' || clean === '/curator') {
     return { page: 'profile' };
   }
@@ -75,6 +84,7 @@ function normalizeRoute(pathname: string): AppRoute {
   const clean = pathname.replace(/\/+$/, '') || '/';
   if (clean === '/adminlogin') return '/adminlogin';
   if (clean === '/admin') return '/admin';
+  if (isSpotifyRedirectPath(clean)) return clean.toLowerCase();
   if (clean === '/about' || clean === '/profile' || clean === '/curator') return '/about';
   if (clean === '/playlist' || clean === '/playlists') return '/playlist';
   if (clean.startsWith('/playlist/')) {

@@ -2,6 +2,7 @@ import { Playlist, SiteConfig, Track } from '../types/site';
 import { formatTotalDuration, sanitizeExternalUrl } from './crypto';
 import { resolvePlaylistCategory } from './playlistCategory';
 import { findPlaylistBySlug, getPlaylistPath } from './playlistSlug';
+import { isSpotifyRedirectPath } from './spotifyRedirect';
 
 const JSON_LD_SCRIPT_ID = 'structured-data-jsonld';
 
@@ -771,6 +772,7 @@ export function resolveRouteSeo(
   const origin = getCanonicalOrigin(config, explicitOrigin);
   const cleanRoute = route.replace(/\/+$/, '') || '/';
   const isAdminRoute = cleanRoute === '/admin' || cleanRoute === '/adminlogin';
+  const isRedirectRoute = isSpotifyRedirectPath(cleanRoute);
   const isProfileRoute =
     cleanRoute === '/about' || cleanRoute === '/profile' || cleanRoute === '/curator';
   const isPlaylistsIndex = cleanRoute === '/playlist' || cleanRoute === '/playlists';
@@ -782,7 +784,7 @@ export function resolveRouteSeo(
     : null;
 
   let canonicalPath = '/';
-  if (isAdminRoute) {
+  if (isAdminRoute || isRedirectRoute) {
     canonicalPath = cleanRoute;
   } else if (isProfileRoute) {
     canonicalPath = '/about';
@@ -816,6 +818,17 @@ export function resolveRouteSeo(
   if (isAdminRoute) {
     title = `Admin Studio | ${normalizedDomain}`;
     robotsDirective = 'noindex, nofollow';
+    jsonLd = null;
+  } else if (isRedirectRoute) {
+    title = `Follow ${config.brand.curatorName} on Spotify`;
+    description = `Follow ${config.brand.curatorName} directly on Spotify to stream curated playlists and updates.`;
+    robotsDirective =
+      'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
+    socialImage = defaultOgImage;
+    socialImageAlt = `Follow ${config.brand.curatorName} on Spotify`;
+    socialImageType = 'image/png';
+    socialImageWidth = 1200;
+    socialImageHeight = 630;
     jsonLd = null;
   } else if (isProfileRoute) {
     title = `About ${config.brand.curatorName} | Profile & Playlists`;
@@ -920,6 +933,7 @@ export function buildSitemapXml(
     { loc: `${origin}/`, changefreq: 'weekly', priority: '1.0', image: '' },
     { loc: `${origin}/playlist`, changefreq: 'weekly', priority: '0.9', image: '' },
     { loc: `${origin}/about`, changefreq: 'monthly', priority: '0.85', image: '' },
+    { loc: `${origin}/follow`, changefreq: 'monthly', priority: '0.7', image: '' },
   ];
 
   const playlistEntries: SitemapUrlEntry[] = visible.map((pl) => {

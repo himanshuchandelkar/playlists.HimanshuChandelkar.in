@@ -10,6 +10,7 @@ import { PlaylistDetailPage } from './components/PlaylistDetailPage';
 import { PlaylistsIndexPage } from './components/PlaylistsIndexPage';
 import { ProfilePage } from './components/ProfilePage';
 import { ShowcasePage } from './components/ShowcasePage';
+import { SpotifyRedirectPage } from './components/SpotifyRedirectPage';
 import { ToastContainer } from './components/ToastContainer';
 import { SiteProvider, useSite } from './context/SiteContext';
 
@@ -22,6 +23,8 @@ const AppRouter: React.FC = () => {
         <AdminLoginPage />
       ) : parsedRoute.page === 'admin' ? (
         <AdminStudioPage />
+      ) : parsedRoute.page === 'spotify_redirect' ? (
+        <SpotifyRedirectPage />
       ) : parsedRoute.page === 'profile' ? (
         <ProfilePage />
       ) : parsedRoute.page === 'playlists' ? (

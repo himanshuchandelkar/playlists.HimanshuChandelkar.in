@@ -12,6 +12,7 @@ import { Playlist } from '../types/site';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
 import { resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath } from '../utils/playlistSlug';
+import { AmbientGlowCard } from './AmbientGlowCard';
 import { IconGlyph } from './IconGlyph';
 import { ResilientImage } from './ResilientImage';
 import { ShowcaseHeader } from './ShowcaseHeader';
@@ -283,7 +284,14 @@ export const ProfilePage: React.FC = () => {
             {/* Right Column: Featured Playlist Spotlight at Matching Height */}
             <div className="lg:col-span-5 flex">
               {featuredPlaylist ? (
-                <aside className="w-full rounded-2xl border border-zinc-800/90 bg-[#111113] overflow-hidden flex flex-col justify-between">
+                <AmbientGlowCard
+                  as="aside"
+                  coverUrl={featuredPlaylist.coverUrl}
+                  fallbackHex={accent}
+                  persistentGlow={true}
+                  wrapperClassName="w-full"
+                  className="w-full rounded-2xl border border-zinc-700/90 bg-[#111113] overflow-hidden flex flex-col justify-between transition-colors duration-200"
+                >
                   <div>
                     <a
                       href={getPlaylistPath(featuredPlaylist, visiblePlaylists)}
@@ -291,7 +299,7 @@ export const ProfilePage: React.FC = () => {
                         e.preventDefault();
                         navigate(getPlaylistPath(featuredPlaylist, visiblePlaylists));
                       }}
-                      className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-950 block group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                      className="relative w-full aspect-[16/10] overflow-hidden bg-zinc-950 block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                     >
                       <ResilientImage
                         src={featuredPlaylist.coverUrl}
@@ -352,7 +360,7 @@ export const ProfilePage: React.FC = () => {
                       <ArrowUpRight className="w-3.5 h-3.5 text-zinc-400" />
                     </a>
                   </div>
-                </aside>
+                </AmbientGlowCard>
               ) : (
                 <div className="relative w-full min-h-[300px] lg:h-full rounded-2xl overflow-hidden border border-zinc-800 bg-[#111113]">
                   <ResilientImage
@@ -533,9 +541,16 @@ export const ProfilePage: React.FC = () => {
                 const runtime = formatTotalDuration(playlist.tracks.map((t) => t.duration));
 
                 return (
-                  <article
+                  <AmbientGlowCard
                     key={playlist.id}
-                    className="group rounded-2xl border border-zinc-800/90 bg-[#111113] overflow-hidden flex flex-col transition-colors duration-200 hover:border-zinc-700"
+                    coverUrl={playlist.coverUrl}
+                    fallbackHex={accent}
+                    persistentGlow={Boolean(playlist.featured)}
+                    className={`rounded-2xl border bg-[#111113] overflow-hidden flex flex-col transition-colors duration-200 ${
+                      playlist.featured
+                        ? 'border-zinc-700/90'
+                        : 'border-zinc-800/90 group-hover:border-zinc-700/80'
+                    }`}
                   >
                     <a
                       href={playlistPath}
@@ -618,7 +633,7 @@ export const ProfilePage: React.FC = () => {
                         </a>
                       </div>
                     </div>
-                  </article>
+                  </AmbientGlowCard>
                 );
               })}
             </div>

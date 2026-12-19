@@ -14,6 +14,10 @@ import {
   resolveRouteSeo,
   safeJsonLdStringify,
 } from './seo';
+import {
+  SPOTIFY_REDIRECT_PATHS,
+  resolveSafeSpotifyProfileUrl,
+} from './spotifyRedirect';
 
 const FALLBACK_CURATOR_DEFAULTS = {
   profileTagline: 'Student',
@@ -277,6 +281,70 @@ export function viteAutoSeoPlugin(): Plugin {
       );
       writeFileEnsuringDir(path.join(distPath, 'llms.txt'), buildLlmsTxt(config, origin));
       writeFileEnsuringDir(path.join(distPath, 'llms-full.txt'), buildLlmsFullTxt(config, origin));
+
+      // 6. Auto-generate Cloudflare Pages _redirects + indexable static HTML fallback for /follow
+      const safeSpotifyProfileUrl = resolveSafeSpotifyProfileUrl(config.brand.spotifyProfileUrl);
+      const safeJsonUrl = JSON.stringify(safeSpotifyProfileUrl).replace(/</g, '\\u003c');
+      const escapedSpotifyUrl = escapeHtml(safeSpotifyProfileUrl);
+      const escapedCurator = escapeHtml(config.brand.curatorName || 'Spotify Profile');
+      const ogImageUrl = escapeHtml(`${origin}/og-image.png`);
+
+      const redirectLines = SPOTIFY_REDIRECT_PATHS.flatMap((routePath) => [
+        `${routePath} ${safeSpotifyProfileUrl} 302`,
+        `${routePath}/ ${safeSpotifyProfileUrl} 302`,
+      ]);
+      writeFileEnsuringDir(path.join(distPath, '_redirects'), `${redirectLines.join('\n')}\n`);
+
+      for (const routePath of SPOTIFY_REDIRECT_PATHS) {
+        const slug = routePath.replace(/^\/+/, '');
+        const redirectSeo = resolveRouteSeo(config, routePath, origin);
+        const escapedTitle = escapeHtml(redirectSeo.title);
+        const escapedDesc = escapeHtml(redirectSeo.description);
+        const escapedCanonical = escapeHtml(`${origin}${routePath}`);
+        const escapedAlt = escapeHtml(redirectSeo.socialImageAlt);
+        const redirectHtml = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="${escapeHtml(redirectSeo.robotsDirective)}" />
+    <title>${escapedTitle}</title>
+    <meta name="description" content="${escapedDesc}" />
+    <link rel="canonical" href="${escapedCanonical}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${escapedTitle}" />
+    <meta property="og:description" content="${escapedDesc}" />
+    <meta property="og:url" content="${escapedCanonical}" />
+    <meta property="og:image" content="${ogImageUrl}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${escapedAlt}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${escapedTitle}" />
+    <meta name="twitter:description" content="${escapedDesc}" />
+    <meta name="twitter:image" content="${ogImageUrl}" />
+    <meta name="twitter:image:alt" content="${escapedAlt}" />
+    <meta http-equiv="refresh" content="0; url=${escapedSpotifyUrl}" />
+    <script>
+      try {
+        if (window.self === window.top) {
+          window.location.replace(${safeJsonUrl});
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#050505;color:#f4f4f5;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;">
+    <main>
+      <h1 style="font-size:20px;margin:0 0 8px;">Follow ${escapedCurator} on Spotify</h1>
+      <p style="font-size:14px;color:#a1a1aa;margin:0 0 20px;">Redirecting you to ${escapedCurator}&apos;s Spotify profile.</p>
+      <a href="${escapedSpotifyUrl}" rel="noopener noreferrer" style="display:inline-block;padding:12px 20px;border-radius:8px;background:#1db954;color:#050505;font-weight:600;text-decoration:none;font-size:14px;">Open on Spotify</a>
+    </main>
+  </body>
+</html>
+`;
+        writeFileEnsuringDir(path.join(distPath, slug, 'index.html'), redirectHtml);
+      }
     },
   };
 }
