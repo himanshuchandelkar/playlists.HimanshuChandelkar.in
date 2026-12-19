@@ -24,7 +24,7 @@ export interface RouteSeoBundle {
 
 const VERIFIED_PROFILE_SAME_AS = [
   'https://himanshuchandelkar.in',
-  'https://spotify.himanshuchandelkar.in',
+  'https://playlists.himanshuchandelkar.in',
   'https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi',
   'https://www.linkedin.com/in/himanshuchandelkar',
   'https://www.instagram.com/himanshuchandelkar',
@@ -119,7 +119,7 @@ export function getCanonicalOrigin(config: SiteConfig, explicitOrigin?: string):
   if (typeof window !== 'undefined' && window.location?.origin) {
     return window.location.origin.replace(/\/+$/, '');
   }
-  const cleanDomain = (config.brand.domainName || 'spotify.himanshuchandelkar.in')
+  const cleanDomain = (config.brand.domainName || 'playlists.himanshuchandelkar.in')
     .replace(/^https?:\/\//i, '')
     .replace(/\/+$/, '')
     .toLowerCase();
@@ -127,7 +127,7 @@ export function getCanonicalOrigin(config: SiteConfig, explicitOrigin?: string):
 }
 
 export function getNormalizedDomain(config: SiteConfig): string {
-  return (config.brand.domainName || 'spotify.himanshuchandelkar.in')
+  return (config.brand.domainName || 'playlists.himanshuchandelkar.in')
     .replace(/^https?:\/\//i, '')
     .replace(/\/+$/, '')
     .toLowerCase();
@@ -773,6 +773,8 @@ export function resolveRouteSeo(
   const cleanRoute = route.replace(/\/+$/, '') || '/';
   const isAdminRoute = cleanRoute === '/admin' || cleanRoute === '/adminlogin';
   const isRedirectRoute = isSpotifyRedirectPath(cleanRoute);
+  const isLegalRoute =
+    cleanRoute === '/legal' || cleanRoute === '/privacy' || cleanRoute === '/terms';
   const isProfileRoute =
     cleanRoute === '/about' || cleanRoute === '/profile' || cleanRoute === '/curator';
   const isPlaylistsIndex = cleanRoute === '/playlist' || cleanRoute === '/playlists';
@@ -786,6 +788,8 @@ export function resolveRouteSeo(
   let canonicalPath = '/';
   if (isAdminRoute || isRedirectRoute) {
     canonicalPath = cleanRoute;
+  } else if (isLegalRoute) {
+    canonicalPath = '/legal';
   } else if (isProfileRoute) {
     canonicalPath = '/about';
   } else if (isPlaylistsIndex) {
@@ -830,6 +834,19 @@ export function resolveRouteSeo(
     socialImageWidth = 1200;
     socialImageHeight = 630;
     jsonLd = null;
+  } else if (isLegalRoute) {
+    const cleanEmail = (config.curator.contactEmail || 'direct@himanshuchandelkar.in')
+      .trim()
+      .toLowerCase();
+    title = `Legal & Privacy | ${normalizedDomain}`;
+    description = `Disclaimer, Spotify trademark notice, zero-tracking privacy summary, and removal contact for ${normalizedDomain}.`;
+    socialImage = defaultOgImage;
+    socialImageAlt = `Legal & Privacy - ${normalizedDomain}`;
+    socialImageType = 'image/png';
+    socialImageWidth = 1200;
+    socialImageHeight = 630;
+    jsonLd = null;
+    noscriptHtml = `<main style="max-width:720px;margin:40px auto;padding:24px;font-family:sans-serif;color:#f4f4f5;"><h1>Legal &amp; Privacy Notice</h1><p>This website (${escapeHtml(normalizedDomain)}) is an independent personal playlist archive curated by ${escapeHtml(config.brand.curatorName)}. It is not affiliated with, endorsed by, or sponsored by Spotify AB. Spotify and related marks are trademarks of Spotify AB.</p><p>No tracking cookies, analytics scripts, ad pixels, or visitor contact forms are used. For privacy or content removal requests, contact <a href="mailto:${escapeHtml(cleanEmail)}" style="color:#1db954;">${escapeHtml(cleanEmail)}</a>.</p></main>`;
   } else if (isProfileRoute) {
     title = `About ${config.brand.curatorName} | Profile & Playlists`;
     ogType = 'profile';
@@ -934,6 +951,7 @@ export function buildSitemapXml(
     { loc: `${origin}/playlist`, changefreq: 'weekly', priority: '0.9', image: '' },
     { loc: `${origin}/about`, changefreq: 'monthly', priority: '0.85', image: '' },
     { loc: `${origin}/follow`, changefreq: 'monthly', priority: '0.7', image: '' },
+    { loc: `${origin}/legal`, changefreq: 'yearly', priority: '0.4', image: '' },
   ];
 
   const playlistEntries: SitemapUrlEntry[] = visible.map((pl) => {
@@ -996,15 +1014,16 @@ export function buildLlmsTxt(config: SiteConfig, explicitOrigin?: string): strin
 
   return `# ${config.brand.curatorName} — Curated Spotify Playlists
 
-> Official Spotify playlist archive curated by ${config.brand.curatorName}${
+> Independent Spotify playlist archive curated by ${config.brand.curatorName}${
     identity ? ` (${identity})` : ''
-  } at ${origin}/. ${visible.length} public playlists (${totalTracks} sequenced tracks) with full tracklists and direct Spotify links.
+  } at ${origin}/. ${visible.length} public playlists (${totalTracks} sequenced tracks) with full tracklists and direct Spotify links. Not affiliated with or endorsed by Spotify AB.
 
 ## Curator Identity
 - Name: ${config.brand.curatorName}
 - Role: ${roleLabel}
 - Profile Page: ${origin}/about
 - All Playlists Directory: ${origin}/playlist
+- Legal & Disclaimer: ${origin}/legal
 - Spotify Profile: ${sanitizeExternalUrl(config.brand.spotifyProfileUrl)}
 ${config.curator.websiteUrl ? `- Main Website: ${sanitizeExternalUrl(config.curator.websiteUrl)}\n` : ''}${
     config.curator.contactEmail ? `- Direct Email: ${config.curator.contactEmail}\n` : ''

@@ -261,6 +261,13 @@ export function viteAutoSeoPlugin(): Plugin {
         renderRouteHtml(baseHtml, aboutSeo, domainName)
       );
 
+      // 3b. Prerender Legal & Privacy page (dist/legal/index.html)
+      const legalSeo = resolveRouteSeo(config, '/legal', origin);
+      writeFileEnsuringDir(
+        path.join(distPath, 'legal', 'index.html'),
+        renderRouteHtml(baseHtml, legalSeo, domainName)
+      );
+
       // 4. Prerender every visible playlist page (dist/playlist/<slug>/index.html)
       for (const playlist of visiblePlaylists) {
         const slug = getPlaylistSlug(playlist, visiblePlaylists);

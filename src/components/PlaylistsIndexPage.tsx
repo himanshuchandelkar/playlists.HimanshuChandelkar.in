@@ -9,6 +9,7 @@ import { AmbientGlowCard } from './AmbientGlowCard';
 import { IconGlyph } from './IconGlyph';
 import { ResilientImage } from './ResilientImage';
 import { ShowcaseHeader } from './ShowcaseHeader';
+import { SiteFooter } from './SiteFooter';
 
 export const PlaylistsIndexPage: React.FC = () => {
   const { config, navigate, showToast } = useSite();
@@ -451,12 +452,7 @@ export const PlaylistsIndexPage: React.FC = () => {
         )}
       </main>
 
-      <footer className="border-t border-zinc-800/80 bg-[#050505]">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-8 pb-[max(1.75rem,env(safe-area-inset-bottom))] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 text-xs text-zinc-500">
-          <p className="break-words">{brand.footerCopyright}</p>
-          <p className="break-words">{brand.footerSubline}</p>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 };

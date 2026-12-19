@@ -1,0 +1,13 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/admin
+  X-Robots-Tag: noindex, nofollow
+
+/adminlogin
+  X-Robots-Tag: noindex, nofollow
+
+/spotify-callback.html
+  X-Robots-Tag: noindex, nofollow

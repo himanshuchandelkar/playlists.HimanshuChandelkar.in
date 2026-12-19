@@ -21,6 +21,7 @@ export interface ParsedRoute {
     | 'playlists'
     | 'playlist_detail'
     | 'profile'
+    | 'legal'
     | 'spotify_redirect'
     | 'adminlogin'
     | 'admin';
@@ -32,6 +33,9 @@ export function parseAppRoute(pathname: string): ParsedRoute {
   if (clean === '/adminlogin') return { page: 'adminlogin' };
   if (clean === '/admin') return { page: 'admin' };
   if (isSpotifyRedirectPath(clean)) return { page: 'spotify_redirect' };
+  if (clean === '/legal' || clean === '/privacy' || clean === '/terms') {
+    return { page: 'legal' };
+  }
   if (clean === '/about' || clean === '/profile' || clean === '/curator') {
     return { page: 'profile' };
   }
@@ -85,6 +89,7 @@ function normalizeRoute(pathname: string): AppRoute {
   if (clean === '/adminlogin') return '/adminlogin';
   if (clean === '/admin') return '/admin';
   if (isSpotifyRedirectPath(clean)) return clean.toLowerCase();
+  if (clean === '/legal' || clean === '/privacy' || clean === '/terms') return '/legal';
   if (clean === '/about' || clean === '/profile' || clean === '/curator') return '/about';
   if (clean === '/playlist' || clean === '/playlists') return '/playlist';
   if (clean.startsWith('/playlist/')) {

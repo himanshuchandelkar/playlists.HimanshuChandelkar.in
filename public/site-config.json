@@ -1,7 +1,7 @@
 {
   "version": 1,
   "brand": {
-    "domainName": "spotify.himanshuchandelkar.in",
+    "domainName": "playlists.himanshuchandelkar.in",
     "logoUrl": "",
     "curatorName": "Himanshu Chandelkar",
     "curatorRole": "Playlist Curator",
@@ -13,7 +13,7 @@
     "curatorAvatarUrl": "https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb",
     "headerCtaLabel": "Open Spotify",
     "headerCtaUrl": "https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi",
-    "footerCopyright": "© 2026 spotify.himanshuchandelkar.in — Curated Sound Archive",
+    "footerCopyright": "© 2026 playlists.himanshuchandelkar.in — Curated Sound Archive",
     "footerSubline": "Updated weekly from the listening room."
   },
   "hero": {
@@ -27,7 +27,7 @@
       {
         "id": "btn_hero_explore",
         "label": "Explore Tracklists",
-        "url": "https://spotify.himanshuchandelkar.in/playlists",
+        "url": "https://playlists.himanshuchandelkar.in/playlists",
         "icon": "headphones",
         "variant": "accent",
         "actionType": "featured_drawer",
@@ -36,7 +36,7 @@
       {
         "id": "btn_hero_share",
         "label": "Copy Hub Link",
-        "url": "https://spotify.himanshuchandelkar.in",
+        "url": "https://playlists.himanshuchandelkar.in",
         "icon": "share",
         "variant": "subtle",
         "actionType": "copy_url",

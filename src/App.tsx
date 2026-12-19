@@ -6,6 +6,7 @@
 import React from 'react';
 import { AdminLoginPage } from './components/AdminLoginPage';
 import { AdminStudioPage } from './components/AdminStudioPage';
+import { LegalPage } from './components/LegalPage';
 import { PlaylistDetailPage } from './components/PlaylistDetailPage';
 import { PlaylistsIndexPage } from './components/PlaylistsIndexPage';
 import { ProfilePage } from './components/ProfilePage';
@@ -25,6 +26,8 @@ const AppRouter: React.FC = () => {
         <AdminStudioPage />
       ) : parsedRoute.page === 'spotify_redirect' ? (
         <SpotifyRedirectPage />
+      ) : parsedRoute.page === 'legal' ? (
+        <LegalPage />
       ) : parsedRoute.page === 'profile' ? (
         <ProfilePage />
       ) : parsedRoute.page === 'playlists' ? (

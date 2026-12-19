@@ -1,31 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/</loc>
+    <loc>https://playlists.himanshuchandelkar.in/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/about</loc>
+    <loc>https://playlists.himanshuchandelkar.in/about</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/follow</loc>
+    <loc>https://playlists.himanshuchandelkar.in/follow</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/sleepless-melodies</loc>
+    <loc>https://playlists.himanshuchandelkar.in/legal</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/sleepless-melodies</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -35,7 +41,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/pov-missing-her-at-3am</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/pov-missing-her-at-3am</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -45,7 +51,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/vibes</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/vibes</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -55,7 +61,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/manifesting-her</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/manifesting-her</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -65,7 +71,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/punjabi-heat</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/punjabi-heat</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -75,7 +81,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/playlist/funk-the-rules</loc>
+    <loc>https://playlists.himanshuchandelkar.in/playlist/funk-the-rules</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -85,13 +91,13 @@
     </image:image>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/llms.txt</loc>
+    <loc>https://playlists.himanshuchandelkar.in/llms.txt</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://spotify.himanshuchandelkar.in/llms-full.txt</loc>
+    <loc>https://playlists.himanshuchandelkar.in/llms-full.txt</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

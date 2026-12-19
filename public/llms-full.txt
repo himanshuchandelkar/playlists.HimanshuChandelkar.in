@@ -1,9 +1,9 @@
 # Himanshu Chandelkar — Complete Spotify Playlist Archive (6 Playlists, 184 Tracks)
 
 Curator: Himanshu Chandelkar (Playlist Curator)
-Canonical Hub: https://spotify.himanshuchandelkar.in/
-All Playlists: https://spotify.himanshuchandelkar.in/playlist
-Curator Profile: https://spotify.himanshuchandelkar.in/about
+Canonical Hub: https://playlists.himanshuchandelkar.in/
+All Playlists: https://playlists.himanshuchandelkar.in/playlist
+Curator Profile: https://playlists.himanshuchandelkar.in/about
 Spotify Profile: https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi
 Main Website: https://himanshuchandelkar.in
 Direct Contact: direct@himanshuchandelkar.in
@@ -11,7 +11,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 1. Sleepless Melodies
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/sleepless-melodies
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/sleepless-melodies
 - Spotify URL: https://open.spotify.com/playlist/7CvcPA6aLlHwKaJyhx2GFq
 - Category: Mood
 - Mood / Chapter: night
@@ -53,7 +53,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 2. POV: Missing Her At 3Am
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/pov-missing-her-at-3am
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/pov-missing-her-at-3am
 - Spotify URL: https://open.spotify.com/playlist/2A43QHqniMRnRXx6Z9JrAG
 - Category: Mood
 - Mood / Chapter: night
@@ -118,7 +118,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 3. Vibes
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/vibes
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/vibes
 - Spotify URL: https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89
 - Category: Mood
 - Mood / Chapter: favorite
@@ -185,7 +185,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 4. Manifesting Her
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/manifesting-her
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/manifesting-her
 - Spotify URL: https://open.spotify.com/playlist/16BUVUBOv3Fn7UFvVWYOYL
 - Category: Mood
 - Mood / Chapter: delusional
@@ -230,7 +230,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 5. Punjabi Heat
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/punjabi-heat
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/punjabi-heat
 - Spotify URL: https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X
 - Category: Genre
 - Mood / Chapter: Punjabi
@@ -254,7 +254,7 @@ Direct Contact: direct@himanshuchandelkar.in
 ---
 
 ## 6. FUNK THE RULES
-- Dedicated Page: https://spotify.himanshuchandelkar.in/playlist/funk-the-rules
+- Dedicated Page: https://playlists.himanshuchandelkar.in/playlist/funk-the-rules
 - Spotify URL: https://open.spotify.com/playlist/7J1MaeQsUEsQVBMmc9cTcU
 - Category: Genre
 - Mood / Chapter: Funk

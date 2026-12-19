@@ -18,7 +18,7 @@ export const PRESET_ARTWORK = [
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
   version: 1,
   brand: {
-    domainName: 'spotify.himanshuchandelkar.in',
+    domainName: 'playlists.himanshuchandelkar.in',
     logoUrl: '',
     curatorName: 'Himanshu Chandelkar',
     curatorRole: 'Playlist Curator',
@@ -30,7 +30,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     curatorAvatarUrl: 'https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb',
     headerCtaLabel: 'Open Spotify',
     headerCtaUrl: 'https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi',
-    footerCopyright: '© 2026 spotify.himanshuchandelkar.in — Curated Sound Archive',
+    footerCopyright: '© 2026 playlists.himanshuchandelkar.in — Curated Sound Archive',
     footerSubline: 'Updated weekly from the listening room.',
   },
   hero: {
@@ -54,7 +54,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       {
         id: 'btn_hero_share',
         label: 'Copy Hub Link',
-        url: 'https://spotify.himanshuchandelkar.in',
+        url: 'https://playlists.himanshuchandelkar.in',
         icon: 'share',
         variant: 'subtle',
         actionType: 'copy_url',
