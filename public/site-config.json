@@ -106,7 +106,7 @@
       "year": "2026",
       "description": "songs to keep you company until morning. late night hindi songs 2026",
       "curatorNote": "Synced directly from Spotify (Public playlist).",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84ebec96f9f366996c35602cd6",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ebec96f9f366996c35602cd6",
       "spotifyUrl": "https://open.spotify.com/playlist/7CvcPA6aLlHwKaJyhx2GFq",
       "featured": false,
       "visible": true,
@@ -1305,7 +1305,7 @@
       "year": "2026",
       "description": "Unmatched energy, hard beats, and top-tier Punjabi hits. Handle with care.",
       "curatorNote": "Synced directly from Spotify (Public playlist).",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
       "spotifyUrl": "https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X",
       "featured": false,
       "visible": true,
@@ -1656,6 +1656,163 @@
           "artist": "ALTERSEREN, Clayzn, Zericxxn",
           "duration": "1:30",
           "spotifyTrackUrl": "https://open.spotify.com/track/0hlnQjtMfoKQHsGDBN3McT"
+        }
+      ]
+    },
+    {
+      "id": "pl_sp_14TCwAkUXtRg0nphhVGrjH",
+      "title": "Ishq After Midnight - Punjabi",
+      "slug": "ishq-after-midnight-punjabi",
+      "category": "Mood",
+      "mood": "Love",
+      "year": "2026",
+      "description": "some feelings just sound better in punjabi. soft punjabi love songs, slow romance & crushing vibes.",
+      "curatorNote": "Synced directly from Spotify (Public playlist).",
+      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84628d0d990abc8b8e4afd490c",
+      "spotifyUrl": "https://open.spotify.com/playlist/14TCwAkUXtRg0nphhVGrjH",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_26d4a444",
+          "title": "Why?",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4N26X9sL75PL7UgVQPsOiG"
+        },
+        {
+          "id": "tr_87371301",
+          "title": "It's Your Choice (feat. Pranjal Dahiya)",
+          "artist": "SHIVXM, Pranjal Dahiya",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/667LFO5awGyzwrG8mGfb0d"
+        },
+        {
+          "id": "tr_81b74c31",
+          "title": "GLIMPSE",
+          "artist": "SV",
+          "duration": "3:06",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5chfX7DUwkXoAxRW7op2xj"
+        },
+        {
+          "id": "tr_3f11be36",
+          "title": "Attraction",
+          "artist": "Sukha, Prodgk",
+          "duration": "3:03",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0biuGbhZwYnuUwMOi4fvaN"
+        },
+        {
+          "id": "tr_a27b48a6",
+          "title": "Letter To Her",
+          "artist": "Kunwarr, Karan Thabal, JayB Singh",
+          "duration": "3:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7dyPxxWUY68kZUpzI6UMLc"
+        },
+        {
+          "id": "tr_da82701d",
+          "title": "Lifeline",
+          "artist": "Amber, Prodgk",
+          "duration": "2:21",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2RCghOjk8nX4AXTgVVaW42"
+        },
+        {
+          "id": "tr_fd1226dd",
+          "title": "Piche Tere",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4ZWoJ4tRi74mHHnItB3k9h"
+        },
+        {
+          "id": "tr_e44604a5",
+          "title": "Crazy4U",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2bvTF18ny11LZOz0uRuOEq"
+        },
+        {
+          "id": "tr_6f28d255",
+          "title": "Two Reasons",
+          "artist": "Amber, Prodgk",
+          "duration": "2:30",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0NeMEr9DrlEzaFOK7kOwlh"
+        },
+        {
+          "id": "tr_767a8b72",
+          "title": "Laapata",
+          "artist": "Bir, Daaku, Kunwarr",
+          "duration": "2:57",
+          "spotifyTrackUrl": "https://open.spotify.com/track/26pMGdf7OKRoVW04fnVobc"
+        },
+        {
+          "id": "tr_d7d2d9f0",
+          "title": "Dil Dardeh",
+          "artist": "Sukha, The PropheC, Navaan Sandhu, JayB Singh",
+          "duration": "3:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0ku4NlnENAuhWyYnKfI4DA"
+        },
+        {
+          "id": "tr_47821bc3",
+          "title": "GALL",
+          "artist": "Kunwarr",
+          "duration": "1:50",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5sx0m0wBSiIlzsjAdczFMl"
+        },
+        {
+          "id": "tr_b51125ee",
+          "title": "Stuck On You",
+          "artist": "Harrdy Sandhu, Bharath",
+          "duration": "2:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6JDHJPtUGGacZxwNbDI0wy"
+        },
+        {
+          "id": "tr_1e670509",
+          "title": "Dreams",
+          "artist": "Amber, Prodgk",
+          "duration": "2:35",
+          "spotifyTrackUrl": "https://open.spotify.com/track/07o00TomLh2ZLGRZ2m1gZK"
+        },
+        {
+          "id": "tr_bb982c40",
+          "title": "Sensation",
+          "artist": "Zehr Vibe, Intense, Sardar Khehra",
+          "duration": "2:48",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2fEsBuz3CWwRyW6TFAsZ1J"
+        },
+        {
+          "id": "tr_0c83feef",
+          "title": "Hypnotic",
+          "artist": "Deep Dhaliwal, Anker Deol",
+          "duration": "2:27",
+          "spotifyTrackUrl": "https://open.spotify.com/track/55nrl1ScrRDCv1ORLoEMlG"
+        },
+        {
+          "id": "tr_ce2cb83f",
+          "title": "Karde Haan",
+          "artist": "Akhil, Manni Sandhu",
+          "duration": "3:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0gnkDCKeOKKbWlZPGoWJFG"
+        },
+        {
+          "id": "tr_e1ff9e75",
+          "title": "She ain’t easy",
+          "artist": "Navaan Sandhu, RXTRO",
+          "duration": "3:11",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5y89pQ19OoAtrINHue853I"
+        },
+        {
+          "id": "tr_26d75dc2",
+          "title": "Behja",
+          "artist": "Parmish Verma, Starboy X, MC SQUARE",
+          "duration": "2:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/22zhpQYauT1cOoO4IUYhGW"
+        },
+        {
+          "id": "tr_836b60e9",
+          "title": "Deewane",
+          "artist": "Navaan Sandhu, Bir, Daaku",
+          "duration": "3:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0S4PcH3EYQYIeLs6nLOpF1"
         }
       ]
     }
