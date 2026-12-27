@@ -27,6 +27,7 @@ import {
   SpotifyUserProfile,
 } from '../utils/spotifyPkce';
 import { IconGlyph } from './IconGlyph';
+import { MoodTagPicker } from './MoodTagPicker';
 import { ResilientImage } from './ResilientImage';
 
 const CLIENT_ID_STORAGE_KEY = 'smd_spotify_client_id_v1';
@@ -66,7 +67,7 @@ export const SpotifyImportModal: React.FC<SpotifyImportModalProps> = ({
   const [profile, setProfile] = useState<SpotifyUserProfile | null>(null);
   const [playlists, setPlaylists] = useState<SpotifyPlaylistSummary[]>([]);
   const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
-  const [importMood, setImportMood] = useState<string>('Curated');
+  const [importMood, setImportMood] = useState<string>('Late Night');
 
   const [connecting, setConnecting] = useState(false);
   const [loadingLibrary, setLoadingLibrary] = useState(false);
@@ -579,15 +580,16 @@ export const SpotifyImportModal: React.FC<SpotifyImportModalProps> = ({
 
                     <div className="flex items-center gap-2">
                       <label htmlFor="import-mood-input" className="text-xs text-zinc-400">
-                        New mood tag:
+                        New mood tags:
                       </label>
                       <input
                         id="import-mood-input"
                         type="text"
                         value={importMood}
+                        placeholder="e.g. Late Night, Chill"
                         onChange={(e) => setImportMood(e.target.value)}
-                        title="Applied only to brand-new playlists; existing playlists keep their current mood tag"
-                        className="w-28 h-8 px-2.5 rounded-md border border-zinc-800 bg-[#08080A] text-xs text-white"
+                        title="Comma-separated mood tags applied only to brand-new playlists; existing playlists keep their current mood tags"
+                        className="w-40 h-8 px-2.5 rounded-md border border-zinc-800 bg-[#08080A] text-xs text-white placeholder:text-zinc-600"
                       />
                       <button
                         type="button"
@@ -598,6 +600,16 @@ export const SpotifyImportModal: React.FC<SpotifyImportModalProps> = ({
                         <RefreshCw className="w-3.5 h-3.5" />
                       </button>
                     </div>
+                  </div>
+
+                  <div className="rounded-xl border border-zinc-800/80 bg-[#08080A] px-3 py-2">
+                    <MoodTagPicker
+                      value={importMood}
+                      playlists={existingPlaylists}
+                      accentColor={accentColor}
+                      compact
+                      onChange={setImportMood}
+                    />
                   </div>
 
                   <div className="max-h-72 overflow-y-auto space-y-2 pr-1">

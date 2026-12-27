@@ -38,6 +38,7 @@ import {
   sanitizeFaviconUrl,
 } from '../utils/favicon';
 import { describeLogoDataUri, encodeLogoFile, isLogoDataUrl } from '../utils/logo';
+import { parseMoodTags } from '../utils/moodTags';
 import { DEFAULT_PLAYLIST_CATEGORIES, resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath, getPlaylistSlug, slugifyPlaylistText } from '../utils/playlistSlug';
 import {
@@ -54,6 +55,7 @@ import {
 } from '../utils/spotifyPkce';
 import { BrandLogo } from './BrandLogo';
 import { IconGlyph } from './IconGlyph';
+import { MoodTagPicker } from './MoodTagPicker';
 import { ResilientImage } from './ResilientImage';
 import { SpotifyImportModal } from './SpotifyImportModal';
 
@@ -321,7 +323,7 @@ export const AdminStudioPage: React.FC = () => {
 
   const handleImportFetchedPlaylists = (
     fetched: SpotifyFetchedPlaylist[],
-    defaultMoodForNew = 'Curated'
+    defaultMoodForNew = 'Late Night'
   ) => {
     const { playlists: nextPlaylists, diff, firstTouchedId } = mergeSpotifyPlaylistsIntoExisting(
       draftRef.current.playlists,
@@ -897,7 +899,7 @@ export const AdminStudioPage: React.FC = () => {
                         >
                           <p className="text-sm font-medium text-white truncate">{pl.title}</p>
                           <p className="text-xs text-zinc-400 truncate">
-                            {resolvePlaylistCategory(pl)} · {pl.mood} · {pl.tracks.length} tracks
+                            {resolvePlaylistCategory(pl)} · {parseMoodTags(pl.mood).join(' · ') || pl.mood} · {pl.tracks.length} tracks
                             {!pl.visible ? ' · Hidden' : ''}
                           </p>
                         </button>
@@ -1158,17 +1160,26 @@ export const AdminStudioPage: React.FC = () => {
                         </select>
                       </div>
 
-                      <div>
+                      <div className="sm:col-span-2">
                         <label className="block text-xs text-zinc-400 mb-1.5">
-                          Tag / Chapter Label
+                          Mood Tags <span className="text-zinc-500">(comma-separated)</span>
                         </label>
                         <input
                           type="text"
                           value={selectedPlaylist.mood}
+                          placeholder="e.g. Late Night, Romantic"
                           onChange={(e) =>
                             updateSelectedPlaylist((pl) => ({ ...pl, mood: e.target.value }))
                           }
-                          className="w-full h-11 px-3.5 rounded-lg border border-zinc-800 bg-[#0A0A0D] text-sm text-white focus:outline-none focus:border-zinc-500"
+                          className="w-full h-11 px-3.5 rounded-lg border border-zinc-800 bg-[#0A0A0D] text-sm text-white placeholder:text-zinc-600 focus:outline-none focus:border-zinc-500"
+                        />
+                        <MoodTagPicker
+                          value={selectedPlaylist.mood}
+                          playlists={draft.playlists}
+                          accentColor={accent}
+                          onChange={(nextMood) =>
+                            updateSelectedPlaylist((pl) => ({ ...pl, mood: nextMood }))
+                          }
                         />
                       </div>
 

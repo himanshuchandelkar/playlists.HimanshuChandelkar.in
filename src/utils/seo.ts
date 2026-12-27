@@ -1,5 +1,6 @@
 import { Playlist, SiteConfig, Track } from '../types/site';
 import { formatTotalDuration, sanitizeExternalUrl } from './crypto';
+import { parseMoodTags } from './moodTags';
 import { resolvePlaylistCategory } from './playlistCategory';
 import { findPlaylistBySlug, getPlaylistPath } from './playlistSlug';
 import { isSpotifyRedirectPath } from './spotifyRedirect';
@@ -223,14 +224,15 @@ export function buildPlaylistSeoDescription(config: SiteConfig, playlist: Playli
 export function buildPlaylistKeywords(config: SiteConfig, playlist: Playlist): string {
   const curator = config.brand.curatorName?.trim() || config.brand.domainName;
   const category = resolvePlaylistCategory(playlist);
+  const moodTags = parseMoodTags(playlist.mood);
   const topArtists = extractTopArtists(playlist.tracks, 6);
   const parts = Array.from(
     new Set(
       [
         playlist.title,
         `${playlist.title} Spotify playlist`,
-        playlist.mood ? `${playlist.mood} playlist` : '',
-        playlist.mood,
+        ...moodTags.map((tag) => `${tag} playlist`),
+        ...moodTags,
         category ? `${category} Spotify playlist` : '',
         ...topArtists,
         curator,
@@ -258,8 +260,8 @@ export function buildSiteKeywords(config: SiteConfig): string {
         `${curator} Spotify playlists`,
         'Spotify playlists',
         'curated Spotify playlists',
-        ...visible.slice(0, 6).map((p) => p.title),
-        ...visible.slice(0, 6).map((p) => p.mood),
+        ...visible.map((p) => p.title),
+        ...visible.flatMap((p) => parseMoodTags(p.mood)),
         ...topArtists,
       ]
         .map((v) => (v || '').trim())
@@ -279,7 +281,7 @@ function buildPlaylistSchema(
   const category = resolvePlaylistCategory(playlist);
   const topArtists = extractTopArtists(playlist.tracks, 6);
   const genres = Array.from(
-    new Set([category, playlist.mood].map((v) => v?.trim()).filter(Boolean))
+    new Set([category, ...parseMoodTags(playlist.mood)].map((v) => v?.trim()).filter(Boolean))
   );
   const pageUrl = `${origin}${getPlaylistPath(playlist, allVisible)}`;
   const spotifyUrl = sanitizeExternalUrl(playlist.spotifyUrl);

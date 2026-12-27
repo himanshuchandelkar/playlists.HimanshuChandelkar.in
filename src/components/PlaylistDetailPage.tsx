@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useSite } from '../context/SiteContext';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
+import { parseMoodTags } from '../utils/moodTags';
 import { resolvePlaylistCategory } from '../utils/playlistCategory';
 import { findPlaylistBySlug, getPlaylistPath } from '../utils/playlistSlug';
 import { IconGlyph } from './IconGlyph';
@@ -211,7 +212,7 @@ export const PlaylistDetailPage: React.FC<PlaylistDetailPageProps> = ({ slug }) 
               <div className="flex flex-wrap items-center gap-2 text-xs text-zinc-400">
                 <span className="text-zinc-200 font-medium">{resolvePlaylistCategory(playlist)}</span>
                 <span aria-hidden="true">·</span>
-                <span>{playlist.mood}</span>
+                <span>{parseMoodTags(playlist.mood).join(' · ') || playlist.mood}</span>
                 <span aria-hidden="true">·</span>
                 <span className="font-mono-tabular">{playlist.year}</span>
                 <span aria-hidden="true">·</span>
@@ -475,7 +476,7 @@ export const PlaylistDetailPage: React.FC<PlaylistDetailPageProps> = ({ slug }) 
                       <div className="absolute bottom-3 left-4 right-4 flex items-center gap-2 text-xs text-zinc-300 truncate">
                         <span>{resolvePlaylistCategory(item)}</span>
                         <span aria-hidden="true">·</span>
-                        <span>{item.mood}</span>
+                        <span>{parseMoodTags(item.mood).join(' · ') || item.mood}</span>
                         <span aria-hidden="true">·</span>
                         <span className="font-mono-tabular">{item.tracks.length} tracks</span>
                       </div>

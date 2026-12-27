@@ -3,6 +3,11 @@ import { ArrowLeft, ArrowUpRight, Check, Copy, ListMusic, Search, X } from 'luci
 import { useSite } from '../context/SiteContext';
 import { Playlist } from '../types/site';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
+import {
+  collectUniqueMoodTags,
+  matchesAnyMoodTag,
+  parseMoodTags,
+} from '../utils/moodTags';
 import { DEFAULT_PLAYLIST_CATEGORIES, resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath } from '../utils/playlistSlug';
 import { AmbientGlowCard } from './AmbientGlowCard';
@@ -16,7 +21,7 @@ export const PlaylistsIndexPage: React.FC = () => {
   const { brand, theme, playlists } = config;
 
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
-  const [selectedMood, setSelectedMood] = useState<string>('All');
+  const [selectedMoods, setSelectedMoods] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const copyTimerRef = useRef<number | null>(null);
@@ -56,23 +61,22 @@ export const PlaylistsIndexPage: React.FC = () => {
   }, [visiblePlaylists, selectedCategory]);
 
   const moods = useMemo(() => {
-    const unique = Array.from(
-      new Set(categoryScopedPlaylists.map((p) => p.mood).filter(Boolean))
-    );
+    const unique = collectUniqueMoodTags(categoryScopedPlaylists);
     return ['All', ...unique];
   }, [categoryScopedPlaylists]);
 
   const filteredPlaylists = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     return categoryScopedPlaylists.filter((playlist) => {
-      const moodMatch = selectedMood === 'All' || playlist.mood === selectedMood;
+      const moodMatch = matchesAnyMoodTag(playlist.mood, selectedMoods);
       if (!moodMatch) return false;
       if (!query) return true;
       const categoryLabel = resolvePlaylistCategory(playlist).toLowerCase();
+      const tagsText = parseMoodTags(playlist.mood).join(' ').toLowerCase();
       const inMeta =
         playlist.title.toLowerCase().includes(query) ||
         playlist.description.toLowerCase().includes(query) ||
-        playlist.mood.toLowerCase().includes(query) ||
+        tagsText.includes(query) ||
         categoryLabel.includes(query);
       const inTracks = playlist.tracks.some(
         (t) =>
@@ -80,7 +84,7 @@ export const PlaylistsIndexPage: React.FC = () => {
       );
       return inMeta || inTracks;
     });
-  }, [categoryScopedPlaylists, selectedMood, searchQuery]);
+  }, [categoryScopedPlaylists, selectedMoods, searchQuery]);
 
   const totalTracksCount = useMemo(
     () => visiblePlaylists.reduce((sum, p) => sum + p.tracks.length, 0),
@@ -94,7 +98,20 @@ export const PlaylistsIndexPage: React.FC = () => {
 
   const handleSelectCategory = (category: string) => {
     setSelectedCategory(category);
-    setSelectedMood('All');
+    setSelectedMoods([]);
+  };
+
+  const handleToggleMood = (mood: string) => {
+    if (mood === 'All') {
+      setSelectedMoods([]);
+      return;
+    }
+    const key = mood.toLowerCase();
+    setSelectedMoods((prev) =>
+      prev.some((item) => item.toLowerCase() === key)
+        ? prev.filter((item) => item.toLowerCase() !== key)
+        : [...prev, mood]
+    );
   };
 
   const handleCopyPageLink = async (playlist: Playlist) => {
@@ -215,7 +232,7 @@ export const PlaylistsIndexPage: React.FC = () => {
               <span>
                 Showing {filteredPlaylists.length} of {visiblePlaylists.length}
               </span>
-              {(searchQuery.trim() || selectedCategory !== 'All' || selectedMood !== 'All') && (
+              {(searchQuery.trim() || selectedCategory !== 'All' || selectedMoods.length > 0) && (
                 <>
                   <span aria-hidden="true">·</span>
                   <button
@@ -223,7 +240,7 @@ export const PlaylistsIndexPage: React.FC = () => {
                     onClick={() => {
                       setSearchQuery('');
                       setSelectedCategory('All');
-                      setSelectedMood('All');
+                      setSelectedMoods([]);
                     }}
                     className="text-zinc-200 hover:text-white underline underline-offset-4 cursor-pointer"
                   >
@@ -271,19 +288,21 @@ export const PlaylistsIndexPage: React.FC = () => {
 
             {moods.length > 2 && (
               <div
-                role="tablist"
-                aria-label="Refine playlists by tag"
+                role="group"
+                aria-label="Refine playlists by one or more tags"
                 className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 sm:pb-0 max-w-full"
               >
                 {moods.map((mood) => {
-                  const isActive = selectedMood === mood;
+                  const isActive =
+                    mood === 'All'
+                      ? selectedMoods.length === 0
+                      : selectedMoods.some((item) => item.toLowerCase() === mood.toLowerCase());
                   return (
                     <button
                       key={mood}
-                      role="tab"
                       type="button"
-                      aria-selected={isActive}
-                      onClick={() => setSelectedMood(mood)}
+                      aria-pressed={isActive}
+                      onClick={() => handleToggleMood(mood)}
                       className={`px-3.5 py-2 min-h-[42px] sm:min-h-[40px] rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
                         isActive
                           ? 'bg-zinc-800 border border-zinc-600 text-white'
@@ -312,7 +331,7 @@ export const PlaylistsIndexPage: React.FC = () => {
               type="button"
               onClick={() => {
                 setSelectedCategory('All');
-                setSelectedMood('All');
+                setSelectedMoods([]);
                 setSearchQuery('');
               }}
               style={{ backgroundColor: accent, color: accentText }}
@@ -365,7 +384,9 @@ export const PlaylistsIndexPage: React.FC = () => {
                       <div className="flex items-center gap-1.5 sm:gap-2 min-w-0 truncate">
                         <span className="truncate">{resolvePlaylistCategory(playlist)}</span>
                         <span aria-hidden="true">·</span>
-                        <span className="truncate">{playlist.mood}</span>
+                        <span className="truncate">
+                          {parseMoodTags(playlist.mood).join(' · ') || playlist.mood}
+                        </span>
                         <span aria-hidden="true" className="hidden sm:inline">·</span>
                         <span className="hidden sm:inline font-mono-tabular">{playlist.year}</span>
                         <span aria-hidden="true">·</span>

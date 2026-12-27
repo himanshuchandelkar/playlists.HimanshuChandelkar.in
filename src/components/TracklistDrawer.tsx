@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, Check, Copy, ExternalLink, X } from 'lucide-reac
 import { useSite } from '../context/SiteContext';
 import { Playlist } from '../types/site';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
+import { parseMoodTags } from '../utils/moodTags';
 import { resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath } from '../utils/playlistSlug';
 import { IconGlyph } from './IconGlyph';
@@ -91,7 +92,9 @@ export const TracklistDrawer: React.FC<TracklistDrawerProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-2 text-xs text-zinc-400 font-medium min-w-0 truncate">
             <span className="truncate">{resolvePlaylistCategory(playlist)}</span>
             <span aria-hidden="true">·</span>
-            <span className="truncate">{playlist.mood}</span>
+            <span className="truncate">
+              {parseMoodTags(playlist.mood).join(' · ') || playlist.mood}
+            </span>
             <span aria-hidden="true" className="hidden sm:inline">·</span>
             <span className="hidden sm:inline font-mono-tabular">{playlist.year}</span>
             <span aria-hidden="true">·</span>

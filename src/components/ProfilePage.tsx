@@ -10,6 +10,7 @@ import {
 import { useSite } from '../context/SiteContext';
 import { Playlist } from '../types/site';
 import { formatTotalDuration, getContrastTextColor, sanitizeExternalUrl } from '../utils/crypto';
+import { parseMoodTags } from '../utils/moodTags';
 import { resolvePlaylistCategory } from '../utils/playlistCategory';
 import { getPlaylistPath } from '../utils/playlistSlug';
 import { AmbientGlowCard } from './AmbientGlowCard';
@@ -572,7 +573,7 @@ export const ProfilePage: React.FC = () => {
                         <div className="flex items-center gap-2 truncate">
                           <span>{resolvePlaylistCategory(playlist)}</span>
                           <span aria-hidden="true">·</span>
-                          <span>{playlist.mood}</span>
+                          <span>{parseMoodTags(playlist.mood).join(' · ') || playlist.mood}</span>
                           <span aria-hidden="true">·</span>
                           <span className="font-mono-tabular">
                             {playlist.tracks.length} tracks
