@@ -62,7 +62,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       },
       {
         id: 'btn_3d34798c',
-        label: 'Visit Main site',
+        label: 'Visit Main Site',
         url: 'https://himanshuchandelkar.in',
         icon: 'external',
         variant: 'subtle',
@@ -109,7 +109,7 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     faviconUrl: '',
     layoutMode: 'bento',
     marqueeText:
-      'Sleepless Melodies · POV: Missing Her At 3Am · Vibes · Manifesting Her · Punjabi Heat · FUNK THE RULES',
+      'Manifesting Her · Ishq After Midnight - Punjabi · Sleepless Melodies · Loved You, Lost Myself · POV: Missing Her at 3 AM · Punjabi Heat · FUNK THE RULES · Vibes',
     showMarquee: true,
     showStats: true,
     showCuratorSection: true,
@@ -120,13 +120,14 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   playlists: [
     {
       id: 'pl_sp_2A43QHqniMRnRXx6Z9JrAG',
-      title: 'POV: Missing Her At 3Am',
+      title: 'POV: Missing Her at 3 AM',
+      slug: 'pov-missing-her-at-3am',
       category: 'Mood',
-      mood: '3Am',
+      mood: 'Late Night, Heartbreak',
       year: '2026',
       description:
-        "it’s 3:00 am, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. slow hindi indie, soft urdu acoustics, and late-night longing.",
-      curatorNote: 'Synced directly from Spotify (Public playlist).',
+        "It's 3:00 AM, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. Slow Hindi indie, soft Urdu acoustics, and late-night longing.",
+      curatorNote: '',
       coverUrl: 'https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6396aab2990fd3c45550a3d',
       spotifyUrl: 'https://open.spotify.com/playlist/2A43QHqniMRnRXx6Z9JrAG',
       featured: true,
@@ -460,11 +461,11 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
     {
       id: 'pl_sp_0SfIydLfI3PtFT1Wrm2O89',
       title: 'Vibes',
-      category: 'Activities',
-      mood: "favorite's",
+      category: 'Mood',
+      mood: 'Chill, Late Night',
       year: '2026',
-      description: 'If you know,you know. If you don’t, just press play',
-      curatorNote: 'Synced directly from Spotify (Public playlist).',
+      description: "If you know, you know. If you don't, just press play.",
+      curatorNote: '',
       coverUrl: 'https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8469b07d62bddfc33c1e80ec98',
       spotifyUrl: 'https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89',
       featured: false,
@@ -766,8 +767,8 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       category: 'Genre',
       mood: 'Acoustic',
       year: '2026',
-      description: "Imported from Himanshu Chandelkar's Spotify library (16 tracks).",
-      curatorNote: 'Synced directly from Spotify (Public playlist).',
+      description: 'Warm, stripped-back acoustic renditions across Hindi and indie favorites.',
+      curatorNote: '',
       coverUrl:
         'https://mosaic.scdn.co/640/ab67616d00001e02416b3231790cc3f7d55f41fbab67616d00001e028e74dbd447eb11a1155c6623ab67616d00001e02af4760238789f0ec97a712c5ab67616d00001e02c9656c4c0638022af5e38b47',
       spotifyUrl: 'https://open.spotify.com/playlist/4IsPbzKlhBpWNdC4UiG4yP',
