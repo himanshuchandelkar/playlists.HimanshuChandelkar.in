@@ -7,7 +7,7 @@
     "curatorRole": "Playlist Curator",
     "spotifyHandle": "@31k3rzl2pqg2l5ycjf7pnfzivryi",
     "profileLabel": "Spotify Profile",
-    "followersCount": "3",
+    "followersCount": "0",
     "followingCount": "38",
     "spotifyProfileUrl": "https://open.spotify.com/user/31k3rzl2pqg2l5ycjf7pnfzivryi",
     "curatorAvatarUrl": "https://i.scdn.co/image/ab6775700000ee85da8e8d0d6c2086b9090975fb",
@@ -99,12 +99,431 @@
   },
   "playlists": [
     {
+      "id": "pl_sp_16BUVUBOv3Fn7UFvVWYOYL",
+      "title": "Manifesting Her",
+      "category": "Mood",
+      "mood": "Romantic, Chill",
+      "year": "2026",
+      "description": "she doesn't know it yet, but she's mine. soft hindi romantic songs, crushing & daydreaming vibes — Arijit Singh, Vishal Mishra, Sachin-Jigar",
+      "curatorNote": "",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c55729e44d363dccfd39c985",
+      "spotifyUrl": "https://open.spotify.com/playlist/16BUVUBOv3Fn7UFvVWYOYL",
+      "featured": true,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_042bb306",
+          "title": "Chann (Ranjha Jogiya [From \"Udta Teer\"])",
+          "artist": "Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya",
+          "duration": "3:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2"
+        },
+        {
+          "id": "tr_c674522e",
+          "title": "Mera Pyar Tera Pyar (From \"Jalebi\")",
+          "artist": "Jeet Gannguli, Arijit Singh",
+          "duration": "4:35",
+          "spotifyTrackUrl": "https://open.spotify.com/track/68PgU2ZNdfWS5EZDchvXo4"
+        },
+        {
+          "id": "tr_aa2f5f4b",
+          "title": "Rehbara",
+          "artist": "Abhijeet Srivastava, Shayra Apoorva",
+          "duration": "2:53",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1q82k8tuu1t6t8H8zHMqWs"
+        },
+        {
+          "id": "tr_cb52bc8e",
+          "title": "Enna Sona",
+          "artist": "A.R. Rahman, Arijit Singh",
+          "duration": "3:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6bdpj89aYEBjhpsenXAsmO"
+        },
+        {
+          "id": "tr_86e91ba1",
+          "title": "Khat",
+          "artist": "Navjot Ahuja",
+          "duration": "4:56",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN"
+        },
+        {
+          "id": "tr_5c6260cf",
+          "title": "Nazr-E-Karam (From \"Between Distances\")",
+          "artist": "Aditya Rikhari, Shreya Ghoshal, Ravator",
+          "duration": "3:57",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5n1z4byTO4NyGCMipY1zeq"
+        },
+        {
+          "id": "tr_d4c8eb7b",
+          "title": "Sawaal",
+          "artist": "Abhijeet Srivastava, Siddhant Bhosle, Shayra Apoorva",
+          "duration": "3:31",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7FfCxoiaShMahjnHEGLGNu"
+        },
+        {
+          "id": "tr_c55f3b08",
+          "title": "Apna Bana Le",
+          "artist": "Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya",
+          "duration": "4:21",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5bQ6oDLqvw8tywmnSmwEyL"
+        },
+        {
+          "id": "tr_e51a0529",
+          "title": "Gehra Hua",
+          "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil, Armaan Khan",
+          "duration": "6:02",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5MCbGWnNLLjoHpbDO3BOgi"
+        },
+        {
+          "id": "tr_99ba6ea5",
+          "title": "Kaise Hua (From \"Kabir Singh\")",
+          "artist": "Vishal Mishra, Manoj Muntashir",
+          "duration": "3:54",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1y1rQTkWmrZdJmjwuK07GC"
+        },
+        {
+          "id": "tr_63080352",
+          "title": "Tum Ho Toh (From \"Saiyaara\")",
+          "artist": "Vishal Mishra, Hansika Pareek, Raj Shekhar",
+          "duration": "5:18",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6G8vN5EUtcDxOXOXadF6kp"
+        },
+        {
+          "id": "tr_d31058f8",
+          "title": "Dil Ibaadat",
+          "artist": "Pritam, KK, Sayeed Quadri",
+          "duration": "5:29",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3Kl8p2PxVf8eAayLwTxOIm"
+        },
+        {
+          "id": "tr_fb0a50f6",
+          "title": "Soni Soni (From \"Ishq Vishk Rebound\")",
+          "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli, Gurpreet Saini",
+          "duration": "2:56",
+          "spotifyTrackUrl": "https://open.spotify.com/track/36N5awamOX6XX5pQn3aFXZ"
+        },
+        {
+          "id": "tr_1342892e",
+          "title": "Janiye (from the Netflix Film \"Chor Nikal Ke Bhaga\")",
+          "artist": "Vishal Mishra, Rashmeet Kaur",
+          "duration": "3:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0645eBDehHcqfiF15hscQV"
+        },
+        {
+          "id": "tr_b032f839",
+          "title": "Aaj Se Teri",
+          "artist": "Amit Trivedi, Arijit Singh",
+          "duration": "5:12",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0EwRpK9wY6lHfcJSt82w4x"
+        },
+        {
+          "id": "tr_5144e161",
+          "title": "Deewana Kar Raha Hai",
+          "artist": "Javed Ali",
+          "duration": "5:38",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2tva3nN2kQhBjHMC7Zlty6"
+        },
+        {
+          "id": "tr_ba654593",
+          "title": "Dilruba Dilnasheen",
+          "artist": "Rito Riba, Siddhant Kaushal",
+          "duration": "2:53",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF"
+        },
+        {
+          "id": "tr_4f32f63f",
+          "title": "Jogan Piya",
+          "artist": "ZelliX",
+          "duration": "3:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1ptrvVtWNBG3ew0y24VadJ"
+        },
+        {
+          "id": "tr_f8826ece",
+          "title": "Tum Bin",
+          "artist": "Asad Khan Niazi, Jayyke",
+          "duration": "3:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1DoR69qvFOoDvgqsuDotxA"
+        },
+        {
+          "id": "tr_fab92eb4",
+          "title": "Humsafar (From \"Saiyaara\")",
+          "artist": "Sachet-Parampara, Sachet Tandon, Parampara Tandon, Irshad Kamil, Prashant Pandey",
+          "duration": "5:22",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0OLTYqD8FpjkLsxJmdWmgi"
+        },
+        {
+          "id": "tr_b4984942",
+          "title": "Aashiqui Aa Gayi",
+          "artist": "Mithoon, Arijit Singh",
+          "duration": "4:20",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7Bnc9gWHdjZAmjSuTY42CJ"
+        },
+        {
+          "id": "tr_942fb7b2",
+          "title": "Kaafi Hai Na (From \"Musafir Cafe\")",
+          "artist": "Garvit - Priyansh, Priyansh Srivastava, Jonita Gandhi, Garvit Soni, Aniket Shukla",
+          "duration": "3:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0PKLIjYe9K78lky2LxUz2P"
+        },
+        {
+          "id": "tr_b7d4a74d",
+          "title": "Glow",
+          "artist": "Kushagra, Showkidd",
+          "duration": "2:47",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4tn4VfTaX3KIoyKjQLYuWp"
+        },
+        {
+          "id": "tr_c52eccf3",
+          "title": "Lihaaz",
+          "artist": "Abhijeet Srivastava, Shayra Apoorva, Samyak Prasana",
+          "duration": "2:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7F7eGanKKwcaAjhdaRZQNe"
+        },
+        {
+          "id": "tr_ff757850",
+          "title": "Love Note",
+          "artist": "Faizan, RYDM",
+          "duration": "2:24",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1p89rzGhwdvgJoO6JnkSMn"
+        },
+        {
+          "id": "tr_1b34f77f",
+          "title": "Kashish",
+          "artist": "Ashish Bhatia, Omkar Singh, Kashish Ratnani",
+          "duration": "3:13",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3anHs4ijBd3Iw0E0fBPwtH"
+        },
+        {
+          "id": "tr_53ff2d52",
+          "title": "Labon Ko",
+          "artist": "Pritam, KK, Sayeed Quadri",
+          "duration": "5:41",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5WncH5iZ5GFlnXm7jKEXVP"
+        },
+        {
+          "id": "tr_517bcb68",
+          "title": "O Sanam",
+          "artist": "Akhil Sachdeva",
+          "duration": "4:25",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7HuuShTJs1tf6rFLDElyik"
+        },
+        {
+          "id": "tr_77f28d61",
+          "title": "Adaayein",
+          "artist": "Tanay Patre",
+          "duration": "2:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7yAT3kGhbqgEmwA4XcYClz"
+        },
+        {
+          "id": "tr_a6d241e6",
+          "title": "Mehak",
+          "artist": "Kartik, ABS",
+          "duration": "2:30",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6gspHdgzQ4VEiMRL99RH1u"
+        },
+        {
+          "id": "tr_c30144cb",
+          "title": "Dilhaara",
+          "artist": "OutStation",
+          "duration": "2:29",
+          "spotifyTrackUrl": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj"
+        },
+        {
+          "id": "tr_a090df40",
+          "title": "Kaise Banu",
+          "artist": "Taaruk Raina",
+          "duration": "2:54",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4L0bU9ecxMP6U6o0ZnPyCt"
+        },
+        {
+          "id": "tr_789b883c",
+          "title": "Shayar",
+          "artist": "Prabhakar Raj, LarkZ, Shubham J",
+          "duration": "4:07",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0qrAOhVXubfyAnMpurwfFS"
+        },
+        {
+          "id": "tr_c46959c1",
+          "title": "Razaa",
+          "artist": "Anand Gupta",
+          "duration": "3:02",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5S2uWsdSmWCfhCtdHLr8fT"
+        }
+      ],
+      "slug": ""
+    },
+    {
+      "id": "pl_sp_14TCwAkUXtRg0nphhVGrjH",
+      "title": "Ishq After Midnight - Punjabi",
+      "slug": "ishq-after-midnight-punjabi",
+      "category": "Mood",
+      "mood": "Late Night, Romantic",
+      "year": "2026",
+      "description": "some feelings just sound better in punjabi. soft punjabi love songs, slow romance & crushing vibes.",
+      "curatorNote": "",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84628d0d990abc8b8e4afd490c",
+      "spotifyUrl": "https://open.spotify.com/playlist/14TCwAkUXtRg0nphhVGrjH",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_26d4a444",
+          "title": "Why?",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4N26X9sL75PL7UgVQPsOiG"
+        },
+        {
+          "id": "tr_87371301",
+          "title": "It's Your Choice (feat. Pranjal Dahiya)",
+          "artist": "SHIVXM, Pranjal Dahiya",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/667LFO5awGyzwrG8mGfb0d"
+        },
+        {
+          "id": "tr_81b74c31",
+          "title": "GLIMPSE",
+          "artist": "SV",
+          "duration": "3:06",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5chfX7DUwkXoAxRW7op2xj"
+        },
+        {
+          "id": "tr_3f11be36",
+          "title": "Attraction",
+          "artist": "Sukha, Prodgk",
+          "duration": "3:03",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0biuGbhZwYnuUwMOi4fvaN"
+        },
+        {
+          "id": "tr_a27b48a6",
+          "title": "Letter To Her",
+          "artist": "Kunwarr, Karan Thabal, JayB Singh",
+          "duration": "3:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7dyPxxWUY68kZUpzI6UMLc"
+        },
+        {
+          "id": "tr_da82701d",
+          "title": "Lifeline",
+          "artist": "Amber, Prodgk",
+          "duration": "2:21",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2RCghOjk8nX4AXTgVVaW42"
+        },
+        {
+          "id": "tr_fd1226dd",
+          "title": "Piche Tere",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4ZWoJ4tRi74mHHnItB3k9h"
+        },
+        {
+          "id": "tr_e44604a5",
+          "title": "Crazy4U",
+          "artist": "Kunwarr, Dishant",
+          "duration": "2:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2bvTF18ny11LZOz0uRuOEq"
+        },
+        {
+          "id": "tr_f175ebaf",
+          "title": "Be Mine",
+          "artist": "Yash Tanwar, hello manisten",
+          "duration": "2:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0aykuSLYGfLKNtQY7Bdo0j"
+        },
+        {
+          "id": "tr_6f28d255",
+          "title": "Two Reasons",
+          "artist": "Amber, Prodgk",
+          "duration": "2:30",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0NeMEr9DrlEzaFOK7kOwlh"
+        },
+        {
+          "id": "tr_767a8b72",
+          "title": "Laapata",
+          "artist": "Bir, Daaku, Kunwarr",
+          "duration": "2:57",
+          "spotifyTrackUrl": "https://open.spotify.com/track/26pMGdf7OKRoVW04fnVobc"
+        },
+        {
+          "id": "tr_d7d2d9f0",
+          "title": "Dil Dardeh",
+          "artist": "Sukha, The PropheC, Navaan Sandhu, JayB Singh",
+          "duration": "3:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0ku4NlnENAuhWyYnKfI4DA"
+        },
+        {
+          "id": "tr_47821bc3",
+          "title": "GALL",
+          "artist": "Kunwarr",
+          "duration": "1:50",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5sx0m0wBSiIlzsjAdczFMl"
+        },
+        {
+          "id": "tr_b51125ee",
+          "title": "Stuck On You",
+          "artist": "Harrdy Sandhu, Bharath",
+          "duration": "2:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6JDHJPtUGGacZxwNbDI0wy"
+        },
+        {
+          "id": "tr_1e670509",
+          "title": "Dreams",
+          "artist": "Amber, Prodgk",
+          "duration": "2:35",
+          "spotifyTrackUrl": "https://open.spotify.com/track/07o00TomLh2ZLGRZ2m1gZK"
+        },
+        {
+          "id": "tr_bb982c40",
+          "title": "Sensation",
+          "artist": "Zehr Vibe, Intense, Sardar Khehra",
+          "duration": "2:48",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2fEsBuz3CWwRyW6TFAsZ1J"
+        },
+        {
+          "id": "tr_0c83feef",
+          "title": "Hypnotic",
+          "artist": "Deep Dhaliwal, Anker Deol",
+          "duration": "2:27",
+          "spotifyTrackUrl": "https://open.spotify.com/track/55nrl1ScrRDCv1ORLoEMlG"
+        },
+        {
+          "id": "tr_ce2cb83f",
+          "title": "Karde Haan",
+          "artist": "Akhil, Manni Sandhu",
+          "duration": "3:33",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0gnkDCKeOKKbWlZPGoWJFG"
+        },
+        {
+          "id": "tr_e1ff9e75",
+          "title": "She ain’t easy",
+          "artist": "Navaan Sandhu, RXTRO",
+          "duration": "3:11",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5y89pQ19OoAtrINHue853I"
+        },
+        {
+          "id": "tr_26d75dc2",
+          "title": "Behja",
+          "artist": "Parmish Verma, Starboy X, MC SQUARE",
+          "duration": "2:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/22zhpQYauT1cOoO4IUYhGW"
+        },
+        {
+          "id": "tr_836b60e9",
+          "title": "Deewane",
+          "artist": "Navaan Sandhu, Bir, Daaku",
+          "duration": "3:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0S4PcH3EYQYIeLs6nLOpF1"
+        }
+      ]
+    },
+    {
       "id": "pl_sp_7CvcPA6aLlHwKaJyhx2GFq",
       "title": "Sleepless Melodies",
       "category": "Mood",
       "mood": "Late Night, Chill",
       "year": "2026",
-      "description": "Songs to keep you company until morning. Late-night Hindi songs for 2026.",
+      "description": "songs to keep you company until morning. late night hindi songs 2026",
       "curatorNote": "",
       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84ebec96f9f366996c35602cd6",
       "spotifyUrl": "https://open.spotify.com/playlist/7CvcPA6aLlHwKaJyhx2GFq",
@@ -293,16 +712,180 @@
           "artist": "Arijit Singh",
           "duration": "4:51",
           "spotifyTrackUrl": "https://open.spotify.com/track/3bfEOwtNn8sr7rUaKCmQXR"
+        },
+        {
+          "id": "tr_26423e83",
+          "title": "Ishq Samajh Paaye (From \"Between Distances\")",
+          "artist": "Aditya Rikhari, Shikhar Saxena",
+          "duration": "3:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1ky5Em7ZrvZptBPEjP0k94"
+        },
+        {
+          "id": "tr_b107f1c7",
+          "title": "Zulfe",
+          "artist": "Saahel, Trosk",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5Jr6BVsaP2w8YgkFxobTYf"
+        }
+      ]
+    },
+    {
+      "id": "pl_sp_14jm5q8biCI0Y7JxNUG5PU",
+      "title": "Loved You, Lost Myself",
+      "slug": "loved-you-lost-myself",
+      "category": "Mood",
+      "mood": "TBD, Indie",
+      "year": "2027",
+      "description": "turns out it was only forever for me. hindi sad songs, breakup & lonely midnight vibes.",
+      "curatorNote": "Synced directly from Spotify (Public playlist).",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da846ff4997fb04b0788f959433d",
+      "spotifyUrl": "https://open.spotify.com/playlist/14jm5q8biCI0Y7JxNUG5PU",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_45f5302b",
+          "title": "Bewafa",
+          "artist": "Madhur Sharma, Moin",
+          "duration": "2:49",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7cGW8WJd0UurTXanpuAmfp"
+        },
+        {
+          "id": "tr_a34b4f33",
+          "title": "Jaam",
+          "artist": "Hardik Bhardwaj, Mofusion, Scxtch",
+          "duration": "2:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2PRjJIgIkNnXXoRZ3Hb2AO"
+        },
+        {
+          "id": "tr_f4353f9f",
+          "title": "Teri Yaad",
+          "artist": "Faheem Abdullah, Hyder Dar, Zia",
+          "duration": "4:53",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1IbvCWzAbzUle559VXyvLy"
+        },
+        {
+          "id": "tr_e7891947",
+          "title": "Ruswa",
+          "artist": "Madhur Sharma, Inayat Kaur Bajaj, Hiten",
+          "duration": "2:56",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4wZupOMgj8NHad5ooySxZg"
+        },
+        {
+          "id": "tr_234b48da",
+          "title": "Tera Zikr",
+          "artist": "Darshan Raval",
+          "duration": "3:28",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0OfaueVeRebAfWsAHajj3z"
+        },
+        {
+          "id": "tr_b43b5910",
+          "title": "Baarishon Mein",
+          "artist": "Darshan Raval",
+          "duration": "3:44",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7doebiokA0utWXWcw7rD82"
+        },
+        {
+          "id": "tr_a79b4491",
+          "title": "Tu Chhod Gyi",
+          "artist": "Madhur Sharma",
+          "duration": "4:24",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0ThgSUaX0Yzy3D1vsAGtVF"
+        },
+        {
+          "id": "tr_272fd84b",
+          "title": "Adhoora",
+          "artist": "Aanchal Tyagi, Madhur Sharma",
+          "duration": "3:54",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0PrdTQ8dyxLVeOk1Hy9ytk"
+        },
+        {
+          "id": "tr_26bc00ea",
+          "title": "Dard",
+          "artist": "Kushagra, Showkidd, Akash Rajput",
+          "duration": "2:45",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6bXrlIITUgU0qnmmTnzrXW"
+        },
+        {
+          "id": "tr_76d79d22",
+          "title": "Madham",
+          "artist": "Saahel, Vedang",
+          "duration": "2:10",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6HIKagkTpKc7ESGa0ilr4n"
+        },
+        {
+          "id": "tr_5e1d952f",
+          "title": "Zakhmi",
+          "artist": "Samad - Bharath, Bharath, Samad Khan",
+          "duration": "2:47",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1rL4P9Rv4HyO9mLCWbAfHZ"
+        },
+        {
+          "id": "tr_36263fea",
+          "title": "Baarish Mein Phir",
+          "artist": "Saahel",
+          "duration": "2:56",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3PbjRHCyZmK84h0qMMIRPw"
+        },
+        {
+          "id": "tr_41becff2",
+          "title": "Mazaakiyan",
+          "artist": "Saahel",
+          "duration": "2:28",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6k7NmvQ4K4v2b9ZqOZ9GYz"
+        },
+        {
+          "id": "tr_74542e75",
+          "title": "Toh Phir Aao - Original Version",
+          "artist": "Pritam, Mustafa Zahid, Sayeed Quadri",
+          "duration": "5:48",
+          "spotifyTrackUrl": "https://open.spotify.com/track/10rTRsKQDEke6Dd1Qj57Jd"
+        },
+        {
+          "id": "tr_73669e2e",
+          "title": "Jaana Nahi",
+          "artist": "Faheem Abdullah, Bunny, Sagar",
+          "duration": "3:29",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4b0yYmtJxaS9sO75LTS8rB"
+        },
+        {
+          "id": "tr_fd4c0df0",
+          "title": "Khwaab",
+          "artist": "Faheem Abdullah, pho",
+          "duration": "5:25",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0H9rWqCXi7gv6kDO3N98ZU"
+        },
+        {
+          "id": "tr_5e34c32e",
+          "title": "Tera Mera Rishta - New Version (From \"Awarapan 2\")",
+          "artist": "Mithoon, Pritam, Mustafa Zahid, Sayeed Quadri, Saaj Bhatt, Subodhh Sharma",
+          "duration": "6:05",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5uvG5xETXhVkBSr09RBjyC"
+        },
+        {
+          "id": "tr_f7cd3bb3",
+          "title": "Haara",
+          "artist": "Darshan Raval",
+          "duration": "3:55",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3HW9WKTpCqjgtESauc9D0Z"
+        },
+        {
+          "id": "tr_9f5948ea",
+          "title": "Zaroorat",
+          "artist": "The Rish",
+          "duration": "2:52",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0JhfRcaTCtksBXAtiFfyHH"
         }
       ]
     },
     {
       "id": "pl_sp_2A43QHqniMRnRXx6Z9JrAG",
-      "title": "POV: Missing Her at 3 AM",
+      "title": "POV: Missing Her At 3Am",
       "category": "Mood",
       "mood": "Late Night, Heartbreak",
       "year": "2026",
-      "description": "It's 3:00 AM, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. Slow Hindi indie, soft Urdu acoustics, and late-night longing.",
+      "description": "it’s 3:00 am, the room is dark, the world is asleep, and you're stuck in a loop of memories you can't replay in real life. slow hindi indie, soft urdu acoustics, and late-night longing.",
       "curatorNote": "",
       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d6396aab2990fd3c45550a3d",
       "spotifyUrl": "https://open.spotify.com/playlist/2A43QHqniMRnRXx6Z9JrAG",
@@ -318,18 +901,11 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/0Y0qi12uVrC1aTvZ0edihf"
         },
         {
-          "id": "tr_9193c9df",
-          "title": "Khwaab",
-          "artist": "Anumita Nadesan",
-          "duration": "2:58",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0iEdt7cayQ2XbicDeWFztj"
-        },
-        {
-          "id": "tr_38cdb936",
-          "title": "Dekha Hi Nahi",
-          "artist": "Osho Jain",
-          "duration": "3:41",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5zK7gzWMZlT4TUf2iN2Wjw"
+          "id": "tr_d71e6ef6",
+          "title": "Tum Se Tum Tak",
+          "artist": "Niyam",
+          "duration": "2:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd"
         },
         {
           "id": "tr_8a14bfb0",
@@ -339,18 +915,11 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/0zriRZdVIwKBjkRhNpX4ei"
         },
         {
-          "id": "tr_d71e6ef6",
-          "title": "Tum Se Tum Tak",
-          "artist": "Niyam",
-          "duration": "2:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4uAQEXmgvtEDKQgeyYrlUd"
-        },
-        {
-          "id": "tr_fba5b2b4",
-          "title": "Iraada",
-          "artist": "Niyam",
-          "duration": "4:20",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1vtoDOyIB1CxhbhHgw83uu"
+          "id": "tr_38cdb936",
+          "title": "Dekha Hi Nahi",
+          "artist": "Osho Jain",
+          "duration": "3:41",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5zK7gzWMZlT4TUf2iN2Wjw"
         },
         {
           "id": "tr_554a5f8d",
@@ -358,6 +927,20 @@
           "artist": "Banjaare, Roni",
           "duration": "3:05",
           "spotifyTrackUrl": "https://open.spotify.com/track/0DpUQ3mpAGy3bYsEKVy6t5"
+        },
+        {
+          "id": "tr_48c3c906",
+          "title": "Khayalon Mein",
+          "artist": "RIJJJ, trapthatflow",
+          "duration": "5:19",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4Mhl7JRldlAY7hGPp3k274"
+        },
+        {
+          "id": "tr_fba5b2b4",
+          "title": "Iraada",
+          "artist": "Niyam",
+          "duration": "4:20",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1vtoDOyIB1CxhbhHgw83uu"
         },
         {
           "id": "tr_52045831",
@@ -654,14 +1237,369 @@
           "spotifyTrackUrl": "https://open.spotify.com/track/1DgdyYtZjfmBOxLuDLHXyH"
         },
         {
-          "id": "tr_48c3c906",
-          "title": "Khayalon Mein",
-          "artist": "RIJJJ, trapthatflow",
-          "duration": "5:19",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4Mhl7JRldlAY7hGPp3k274"
+          "id": "tr_9193c9df",
+          "title": "Khwaab",
+          "artist": "Anumita Nadesan",
+          "duration": "2:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0iEdt7cayQ2XbicDeWFztj"
         }
       ],
       "slug": "pov-missing-her-at-3am"
+    },
+    {
+      "id": "pl_sp_0kmXnBqlJYYahQjTvmte4X",
+      "title": "Punjabi Heat",
+      "category": "Genre",
+      "mood": "High Energy",
+      "year": "2026",
+      "description": "Unmatched energy, hard beats, and top-tier Punjabi hits. Handle with care.",
+      "curatorNote": "",
+      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
+      "spotifyUrl": "https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_05796c3c",
+          "title": "Aujla Szn",
+          "artist": "Karan Aujla, Mxrci",
+          "duration": "3:38",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6FA6lEbtWNxknRtaok2Ua4"
+        },
+        {
+          "id": "tr_7d5f4f88",
+          "title": "Generational",
+          "artist": "Jxggi, Cem Dikici, Sickboi",
+          "duration": "2:46",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0XDwhUZ7hKs3zcwjAKybQ2"
+        },
+        {
+          "id": "tr_7c9654bd",
+          "title": "MF Gabhru!",
+          "artist": "Karan Aujla, Ikky",
+          "duration": "3:20",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1jjmRJyc4A8bzH9PlLQdG3"
+        },
+        {
+          "id": "tr_52c5af06",
+          "title": "Mexico",
+          "artist": "Karan Aujla",
+          "duration": "3:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/097AZpnjya5BdD4SGpWzIA"
+        },
+        {
+          "id": "tr_4bb89428",
+          "title": "EX-FILES",
+          "artist": "Baggh-e SMG, BIG KAY SMG, Farmaan SMG",
+          "duration": "3:16",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4pFgcMU0LSo73Df61Cge6U"
+        },
+        {
+          "id": "tr_f7219e18",
+          "title": "Straight Up",
+          "artist": "Karan Aujla, Mxrci",
+          "duration": "3:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3fky26FqPkMmTyg8wXJXp0"
+        },
+        {
+          "id": "tr_e9dc79be",
+          "title": "Devil",
+          "artist": "Diljit Dosanjh, Intense, HIZZY HUNDAL",
+          "duration": "2:32",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6rGOy7dWFadX9gZIxvC3fM"
+        },
+        {
+          "id": "tr_a9c9787a",
+          "title": "East Side Flow",
+          "artist": "Sidhu Moose Wala",
+          "duration": "3:44",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0wGrTrI43CKmfzbFNNhftb"
+        },
+        {
+          "id": "tr_8efbac3a",
+          "title": "Majhail",
+          "artist": "AP Dhillon, Gurinder Gill, Manni Sandhu",
+          "duration": "2:55",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0cpyy8xLYRt1OdlnqPmMnm"
+        },
+        {
+          "id": "tr_29f0e5d2",
+          "title": "Dawood",
+          "artist": "Sidhu Moose Wala",
+          "duration": "3:17",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2erjvSbTPKGalbZZhPgcCL"
+        },
+        {
+          "id": "tr_668c2882",
+          "title": "Don't Look",
+          "artist": "Karan Aujla",
+          "duration": "3:06",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5f3PgI4zW2oErM3j3MWTWW"
+        },
+        {
+          "id": "tr_5d5e9136",
+          "title": "Vancouver",
+          "artist": "Cheema Y, Gur Sidhu",
+          "duration": "2:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1QKIZctspbifzxSJr6i7JX"
+        },
+        {
+          "id": "tr_9b6a8f56",
+          "title": "Fully Loaded",
+          "artist": "Tegi Pannu, Manni Sandhu",
+          "duration": "2:28",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5zUPoHkgqAr1XwTMNzNtGs"
+        },
+        {
+          "id": "tr_a14c675c",
+          "title": "Top Fella",
+          "artist": "Karan Aujla, Mxrci",
+          "duration": "3:21",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4x8JsInrhf0yWYFRpF4vRz"
+        },
+        {
+          "id": "tr_e05cfa5a",
+          "title": "5-7",
+          "artist": "Karan Aujla, Mxrci",
+          "duration": "2:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6PRFDCNAMLeSZimkPGrKMG"
+        },
+        {
+          "id": "tr_85e62943",
+          "title": "Trapped",
+          "artist": "Deep Dhaliwal, Anker Deol",
+          "duration": "2:35",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4nKmQHMguhj6r372HIzjsp"
+        },
+        {
+          "id": "tr_2ada3299",
+          "title": "Rich & Famous",
+          "artist": "Jasmine Sandlas, Navaan Sandhu, Mofusion",
+          "duration": "2:14",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2X1aB3uvTV4rj03HSsICSx"
+        },
+        {
+          "id": "tr_50464a4e",
+          "title": "Going High",
+          "artist": "JP47, Mad Mix",
+          "duration": "1:55",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2pdvCFecZszYQbaoOnrKPp"
+        },
+        {
+          "id": "tr_029f773f",
+          "title": "Sifar Safar",
+          "artist": "Karan Aujla",
+          "duration": "3:00",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3lQPwCmD918SyoiIkw1zqx"
+        },
+        {
+          "id": "tr_9e809294",
+          "title": "4PF",
+          "artist": "BIG KAY SMG, Baggh-e SMG, Farmaan SMG",
+          "duration": "3:03",
+          "spotifyTrackUrl": "https://open.spotify.com/track/04Gyftm06xrJ48BvqhxhIy"
+        },
+        {
+          "id": "tr_5739491e",
+          "title": "IYKYK",
+          "artist": "Jxggi, Dishant, Sickboi",
+          "duration": "2:35",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3Hp5UfErvtHw0SlkRPHkf9"
+        },
+        {
+          "id": "tr_4ce4ac9e",
+          "title": "Goin' Off",
+          "artist": "Karan Aujla, Mxrci",
+          "duration": "2:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3txE0SZnwamBhYB2ZQtHwU"
+        },
+        {
+          "id": "tr_75ae21d9",
+          "title": "Yeah",
+          "artist": "SAHIB, Sikander Kahlon, RMBO, Mxrci",
+          "duration": "3:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/51d3IT5Il7NU8GHia58WBa"
+        },
+        {
+          "id": "tr_c35b1f69",
+          "title": "Top G",
+          "artist": "Shubh",
+          "duration": "2:45",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0u4SME36stWEAC8qFjCH3h"
+        },
+        {
+          "id": "tr_d30ad3fb",
+          "title": "Game Over",
+          "artist": "Karan Aujla",
+          "duration": "2:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3uzO5S78QEW2GQuXmj4S5n"
+        },
+        {
+          "id": "tr_4bb73614",
+          "title": "Bexley .Road",
+          "artist": "Baggh-e SMG, BIG KAY SMG, Farmaan SMG",
+          "duration": "2:50",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0gHProQhPc0YQ2pDfGuIjn"
+        },
+        {
+          "id": "tr_4f6692b8",
+          "title": "Daytona",
+          "artist": "Karan Aujla, Ikky",
+          "duration": "3:13",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1dlCoq7vdDnuAzo3DYPTY4"
+        },
+        {
+          "id": "tr_29dfd096",
+          "title": "XYZ",
+          "artist": "Real Boss, Arvin Beatz",
+          "duration": "2:30",
+          "spotifyTrackUrl": "https://open.spotify.com/track/64cKGPrHXNM05AiRLX3Pm0"
+        },
+        {
+          "id": "tr_a8ce62a6",
+          "title": "SIN CITY",
+          "artist": "Karan Bhargava, Sharn, 40k",
+          "duration": "2:21",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6n3k7xddrkbDPCQSUGzB9C"
+        }
+      ]
+    },
+    {
+      "id": "pl_sp_7J1MaeQsUEsQVBMmc9cTcU",
+      "title": "FUNK THE RULES",
+      "slug": "funk-the-rules",
+      "category": "Genre",
+      "mood": "High Energy",
+      "year": "2026",
+      "description": "Heavy bass, zero filter. Turn it up.",
+      "curatorNote": "",
+      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020f2769981df15fc27044d428ab67616d00001e021c36f08e93828ae8ab98c5a5ab67616d00001e02471c1ef7573c4e3e46735975ab67616d00001e02b3f8f202653ed4be06522a6b",
+      "spotifyUrl": "https://open.spotify.com/playlist/7J1MaeQsUEsQVBMmc9cTcU",
+      "featured": false,
+      "visible": true,
+      "customButtons": [],
+      "tracks": [
+        {
+          "id": "tr_639ded20",
+          "title": "EASY MONEY",
+          "artist": "dvspair",
+          "duration": "1:44",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2o3sBRNGY3WpPMbuQBeMN6"
+        },
+        {
+          "id": "tr_f818f186",
+          "title": "pursuit - super slowed",
+          "artist": "isq",
+          "duration": "2:04",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1iUcqWuTFgIteSnAItMMr0"
+        },
+        {
+          "id": "tr_e0902293",
+          "title": "pyro - super slowed",
+          "artist": "ZERTAL",
+          "duration": "1:43",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3fmFjQWmEivvmHI0fgfbL1"
+        },
+        {
+          "id": "tr_0d696cda",
+          "title": "LOW EFFORT",
+          "artist": "dvspair, CHERIZEM",
+          "duration": "1:19",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1powfkucT8JOQ5r37pD4Wu"
+        },
+        {
+          "id": "tr_b1286455",
+          "title": "addiction",
+          "artist": "LONOWN, Asenssia",
+          "duration": "3:28",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2T3vYzsy7BuHDR8bhwxyIp"
+        },
+        {
+          "id": "tr_d4b97503",
+          "title": "TURAN - Super Slowed",
+          "artist": "ASTXR, MC ETERNA",
+          "duration": "2:17",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7sU4IQXzWHNulFC3uN5V8y"
+        },
+        {
+          "id": "tr_f43c5bbf",
+          "title": "pussypodium - Slowed",
+          "artist": "akiaura, LONOWN",
+          "duration": "3:31",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7HIbewxNvNHNfn8QMDh6WS"
+        },
+        {
+          "id": "tr_b9dd0a21",
+          "title": "pulsebreaker",
+          "artist": "OTVphonk, ZERTAL",
+          "duration": "1:58",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2c2g8f4fMNA3gnSDcrX5OD"
+        },
+        {
+          "id": "tr_42e5c18f",
+          "title": "discipline - Slowed",
+          "artist": "HELLBLADE",
+          "duration": "1:37",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1iVvOJIrgaF3LjW0YI5cLt"
+        },
+        {
+          "id": "tr_c709a118",
+          "title": "g0dd4mn",
+          "artist": "KILL0",
+          "duration": "1:34",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7C4hfgFXJlW5sUhssgcSah"
+        },
+        {
+          "id": "tr_703397f8",
+          "title": "Farben - Hardtekk Version - Super Slowed",
+          "artist": "Akureme, Atash",
+          "duration": "2:27",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1WgGDGOfdd0Z8fakuWN9Yw"
+        },
+        {
+          "id": "tr_2e9a7612",
+          "title": "byebye.wav - Super Slowed",
+          "artist": "SXCREDMANE",
+          "duration": "2:26",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4bZhRqQIWRMUqb4igQsIjG"
+        },
+        {
+          "id": "tr_733298d4",
+          "title": "GODMODE",
+          "artist": "gef7est, Plur",
+          "duration": "2:39",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2lbNQ6JpyDOtpFdPYioT1J"
+        },
+        {
+          "id": "tr_53d8d011",
+          "title": "Struggle - Slowed",
+          "artist": "onimanxd",
+          "duration": "1:51",
+          "spotifyTrackUrl": "https://open.spotify.com/track/3rcNjuY8uGSRj2eSQmH3Xr"
+        },
+        {
+          "id": "tr_fbbe8e4b",
+          "title": "Montagem Na Volta - Slowed",
+          "artist": "ALTERSEREN, Clayzn, Zericxxn",
+          "duration": "1:30",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0hlnQjtMfoKQHsGDBN3McT"
+        },
+        {
+          "id": "tr_fb3dd015",
+          "title": "MONTAGEM KALI - Slowed",
+          "artist": "SCARIONIX, chipbagov, IMMORTAL PLAYA",
+          "duration": "1:54",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4HbOxSPmhghI3BxpLq0CBv"
+        },
+        {
+          "id": "tr_ba5d0ab2",
+          "title": "BAILA SIN FRENO - Slowed",
+          "artist": "SCARIONIX, chipbagov, IMMORTAL PLAYA",
+          "duration": "1:53",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6E1AM1OtICfrm0t1PsxEFh"
+        }
+      ]
     },
     {
       "id": "pl_sp_0SfIydLfI3PtFT1Wrm2O89",
@@ -669,9 +1607,9 @@
       "category": "Mood",
       "mood": "Chill, Late Night",
       "year": "2026",
-      "description": "If you know, you know. If you don't, just press play.",
+      "description": "If you know,you know. If you don’t, just press play",
       "curatorNote": "",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8469b07d62bddfc33c1e80ec98",
+      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8469b07d62bddfc33c1e80ec98",
       "spotifyUrl": "https://open.spotify.com/playlist/0SfIydLfI3PtFT1Wrm2O89",
       "featured": false,
       "visible": true,
@@ -1054,766 +1992,20 @@
           "artist": "KK, Suzanne D'Mello, Chirantan Bhatt, Shakeel Azmi",
           "duration": "5:46",
           "spotifyTrackUrl": "https://open.spotify.com/track/46gHeVTWOJ1jQLwnlH93MW"
-        }
-      ]
-    },
-    {
-      "id": "pl_sp_16BUVUBOv3Fn7UFvVWYOYL",
-      "title": "Manifesting Her",
-      "category": "Mood",
-      "mood": "Romantic, Chill",
-      "year": "2026",
-      "description": "She doesn't know it yet, but she's mine. Soft Hindi romantic songs, crushing, and daydreaming vibes — featuring Arijit Singh, Vishal Mishra, and Sachin-Jigar.",
-      "curatorNote": "",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c55729e44d363dccfd39c985",
-      "spotifyUrl": "https://open.spotify.com/playlist/16BUVUBOv3Fn7UFvVWYOYL",
-      "featured": true,
-      "visible": true,
-      "customButtons": [],
-      "tracks": [
-        {
-          "id": "tr_042bb306",
-          "title": "Chann (Ranjha Jogiya [From \"Udta Teer\"])",
-          "artist": "Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya",
-          "duration": "3:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2oxJR1QaLRhLMDVZGhf2y2"
         },
         {
-          "id": "tr_c674522e",
-          "title": "Mera Pyar Tera Pyar (From \"Jalebi\")",
-          "artist": "Jeet Gannguli, Arijit Singh",
-          "duration": "4:35",
-          "spotifyTrackUrl": "https://open.spotify.com/track/68PgU2ZNdfWS5EZDchvXo4"
-        },
-        {
-          "id": "tr_aa2f5f4b",
-          "title": "Rehbara",
-          "artist": "Abhijeet Srivastava, Shayra Apoorva",
-          "duration": "2:53",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1q82k8tuu1t6t8H8zHMqWs"
-        },
-        {
-          "id": "tr_cb52bc8e",
-          "title": "Enna Sona",
-          "artist": "A.R. Rahman, Arijit Singh",
-          "duration": "3:33",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6bdpj89aYEBjhpsenXAsmO"
-        },
-        {
-          "id": "tr_86e91ba1",
-          "title": "Khat",
-          "artist": "Navjot Ahuja",
-          "duration": "4:56",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3gixnmepHSsyAuho34rprN"
-        },
-        {
-          "id": "tr_5c6260cf",
-          "title": "Nazr-E-Karam (From \"Between Distances\")",
-          "artist": "Aditya Rikhari, Shreya Ghoshal, Ravator",
-          "duration": "3:57",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5n1z4byTO4NyGCMipY1zeq"
-        },
-        {
-          "id": "tr_d4c8eb7b",
-          "title": "Sawaal",
-          "artist": "Abhijeet Srivastava, Siddhant Bhosle, Shayra Apoorva",
-          "duration": "3:31",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7FfCxoiaShMahjnHEGLGNu"
-        },
-        {
-          "id": "tr_c55f3b08",
-          "title": "Apna Bana Le",
-          "artist": "Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya",
-          "duration": "4:21",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5bQ6oDLqvw8tywmnSmwEyL"
-        },
-        {
-          "id": "tr_e51a0529",
-          "title": "Gehra Hua",
-          "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil, Armaan Khan",
-          "duration": "6:02",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5MCbGWnNLLjoHpbDO3BOgi"
-        },
-        {
-          "id": "tr_99ba6ea5",
-          "title": "Kaise Hua (From \"Kabir Singh\")",
-          "artist": "Vishal Mishra, Manoj Muntashir",
+          "id": "tr_dbe58181",
+          "title": "Noor",
+          "artist": "Arslan Nizami, Duha Shah, Hyder Dar",
           "duration": "3:54",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1y1rQTkWmrZdJmjwuK07GC"
+          "spotifyTrackUrl": "https://open.spotify.com/track/7s2e7TAiZtmIJK72ETrRZX"
         },
         {
-          "id": "tr_63080352",
-          "title": "Tum Ho Toh (From \"Saiyaara\")",
-          "artist": "Vishal Mishra, Hansika Pareek, Raj Shekhar",
-          "duration": "5:18",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6G8vN5EUtcDxOXOXadF6kp"
-        },
-        {
-          "id": "tr_d31058f8",
-          "title": "Dil Ibaadat",
-          "artist": "Pritam, KK, Sayeed Quadri",
-          "duration": "5:29",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3Kl8p2PxVf8eAayLwTxOIm"
-        },
-        {
-          "id": "tr_fb0a50f6",
-          "title": "Soni Soni (From \"Ishq Vishk Rebound\")",
-          "artist": "Darshan Raval, Jonita Gandhi, Rochak Kohli, Gurpreet Saini",
-          "duration": "2:56",
-          "spotifyTrackUrl": "https://open.spotify.com/track/36N5awamOX6XX5pQn3aFXZ"
-        },
-        {
-          "id": "tr_1342892e",
-          "title": "Janiye (from the Netflix Film \"Chor Nikal Ke Bhaga\")",
-          "artist": "Vishal Mishra, Rashmeet Kaur",
-          "duration": "3:43",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0645eBDehHcqfiF15hscQV"
-        },
-        {
-          "id": "tr_b032f839",
-          "title": "Aaj Se Teri",
-          "artist": "Amit Trivedi, Arijit Singh",
-          "duration": "5:12",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0EwRpK9wY6lHfcJSt82w4x"
-        },
-        {
-          "id": "tr_5144e161",
-          "title": "Deewana Kar Raha Hai",
-          "artist": "Javed Ali",
-          "duration": "5:38",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2tva3nN2kQhBjHMC7Zlty6"
-        },
-        {
-          "id": "tr_ba654593",
-          "title": "Dilruba Dilnasheen",
-          "artist": "Rito Riba, Siddhant Kaushal",
-          "duration": "2:53",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF"
-        },
-        {
-          "id": "tr_4f32f63f",
-          "title": "Jogan Piya",
-          "artist": "ZelliX",
-          "duration": "3:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1ptrvVtWNBG3ew0y24VadJ"
-        },
-        {
-          "id": "tr_f8826ece",
-          "title": "Tum Bin",
-          "artist": "Asad Khan Niazi, Jayyke",
-          "duration": "3:26",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1DoR69qvFOoDvgqsuDotxA"
-        },
-        {
-          "id": "tr_fab92eb4",
-          "title": "Humsafar (From \"Saiyaara\")",
-          "artist": "Sachet-Parampara, Sachet Tandon, Parampara Tandon, Irshad Kamil, Prashant Pandey",
-          "duration": "5:22",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0OLTYqD8FpjkLsxJmdWmgi"
-        },
-        {
-          "id": "tr_b4984942",
-          "title": "Aashiqui Aa Gayi",
-          "artist": "Mithoon, Arijit Singh",
-          "duration": "4:20",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7Bnc9gWHdjZAmjSuTY42CJ"
-        },
-        {
-          "id": "tr_942fb7b2",
-          "title": "Kaafi Hai Na (From \"Musafir Cafe\")",
-          "artist": "Garvit - Priyansh, Priyansh Srivastava, Jonita Gandhi, Garvit Soni, Aniket Shukla",
-          "duration": "3:15",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0PKLIjYe9K78lky2LxUz2P"
-        },
-        {
-          "id": "tr_b7d4a74d",
-          "title": "Glow",
-          "artist": "Kushagra, Showkidd",
-          "duration": "2:47",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4tn4VfTaX3KIoyKjQLYuWp"
-        },
-        {
-          "id": "tr_c52eccf3",
-          "title": "Lihaaz",
-          "artist": "Abhijeet Srivastava, Shayra Apoorva, Samyak Prasana",
-          "duration": "2:58",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7F7eGanKKwcaAjhdaRZQNe"
-        },
-        {
-          "id": "tr_ff757850",
-          "title": "Love Note",
-          "artist": "Faizan, RYDM",
-          "duration": "2:24",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1p89rzGhwdvgJoO6JnkSMn"
-        },
-        {
-          "id": "tr_1b34f77f",
-          "title": "Kashish",
-          "artist": "Ashish Bhatia, Omkar Singh, Kashish Ratnani",
-          "duration": "3:13",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3anHs4ijBd3Iw0E0fBPwtH"
-        },
-        {
-          "id": "tr_53ff2d52",
-          "title": "Labon Ko",
-          "artist": "Pritam, KK, Sayeed Quadri",
-          "duration": "5:41",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5WncH5iZ5GFlnXm7jKEXVP"
-        },
-        {
-          "id": "tr_517bcb68",
-          "title": "O Sanam",
-          "artist": "Akhil Sachdeva",
-          "duration": "4:25",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7HuuShTJs1tf6rFLDElyik"
-        },
-        {
-          "id": "tr_77f28d61",
-          "title": "Adaayein",
-          "artist": "Tanay Patre",
-          "duration": "2:58",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7yAT3kGhbqgEmwA4XcYClz"
-        },
-        {
-          "id": "tr_a6d241e6",
-          "title": "Mehak",
-          "artist": "Kartik, ABS",
-          "duration": "2:30",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6gspHdgzQ4VEiMRL99RH1u"
-        },
-        {
-          "id": "tr_c30144cb",
-          "title": "Dilhaara",
-          "artist": "OutStation",
-          "duration": "2:29",
-          "spotifyTrackUrl": "https://open.spotify.com/track/43RMan6JJampgJy3u7Dqjj"
-        },
-        {
-          "id": "tr_a090df40",
-          "title": "Kaise Banu",
-          "artist": "Taaruk Raina",
-          "duration": "2:54",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4L0bU9ecxMP6U6o0ZnPyCt"
-        }
-      ],
-      "slug": ""
-    },
-    {
-      "id": "pl_sp_0kmXnBqlJYYahQjTvmte4X",
-      "title": "Punjabi Heat",
-      "category": "Genre",
-      "mood": "High Energy",
-      "year": "2026",
-      "description": "Unmatched energy, hard beats, and top-tier Punjabi hits. Handle with care.",
-      "curatorNote": "",
-      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843b76257035091598aab22736",
-      "spotifyUrl": "https://open.spotify.com/playlist/0kmXnBqlJYYahQjTvmte4X",
-      "featured": false,
-      "visible": true,
-      "customButtons": [],
-      "tracks": [
-        {
-          "id": "tr_05796c3c",
-          "title": "Aujla Szn",
-          "artist": "Karan Aujla, Mxrci",
-          "duration": "3:38",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6FA6lEbtWNxknRtaok2Ua4"
-        },
-        {
-          "id": "tr_7d5f4f88",
-          "title": "Generational",
-          "artist": "Jxggi, Cem Dikici, Sickboi",
-          "duration": "2:46",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0XDwhUZ7hKs3zcwjAKybQ2"
-        },
-        {
-          "id": "tr_7c9654bd",
-          "title": "MF Gabhru!",
-          "artist": "Karan Aujla, Ikky",
-          "duration": "3:20",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1jjmRJyc4A8bzH9PlLQdG3"
-        },
-        {
-          "id": "tr_52c5af06",
-          "title": "Mexico",
-          "artist": "Karan Aujla",
-          "duration": "3:26",
-          "spotifyTrackUrl": "https://open.spotify.com/track/097AZpnjya5BdD4SGpWzIA"
-        },
-        {
-          "id": "tr_4bb89428",
-          "title": "EX-FILES",
-          "artist": "Baggh-e SMG, BIG KAY SMG, Farmaan SMG",
-          "duration": "3:16",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4pFgcMU0LSo73Df61Cge6U"
-        },
-        {
-          "id": "tr_f7219e18",
-          "title": "Straight Up",
-          "artist": "Karan Aujla, Mxrci",
-          "duration": "3:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3fky26FqPkMmTyg8wXJXp0"
-        },
-        {
-          "id": "tr_e9dc79be",
-          "title": "Devil",
-          "artist": "Diljit Dosanjh, Intense, HIZZY HUNDAL",
-          "duration": "2:32",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6rGOy7dWFadX9gZIxvC3fM"
-        },
-        {
-          "id": "tr_a9c9787a",
-          "title": "East Side Flow",
-          "artist": "Sidhu Moose Wala",
-          "duration": "3:44",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0wGrTrI43CKmfzbFNNhftb"
-        },
-        {
-          "id": "tr_8efbac3a",
-          "title": "Majhail",
-          "artist": "AP Dhillon, Gurinder Gill, Manni Sandhu",
-          "duration": "2:55",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0cpyy8xLYRt1OdlnqPmMnm"
-        },
-        {
-          "id": "tr_29f0e5d2",
-          "title": "Dawood",
-          "artist": "Sidhu Moose Wala",
-          "duration": "3:17",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2erjvSbTPKGalbZZhPgcCL"
-        },
-        {
-          "id": "tr_668c2882",
-          "title": "Don't Look",
-          "artist": "Karan Aujla",
-          "duration": "3:06",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5f3PgI4zW2oErM3j3MWTWW"
-        },
-        {
-          "id": "tr_5d5e9136",
-          "title": "Vancouver",
-          "artist": "Cheema Y, Gur Sidhu",
-          "duration": "2:43",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1QKIZctspbifzxSJr6i7JX"
-        },
-        {
-          "id": "tr_9b6a8f56",
-          "title": "Fully Loaded",
-          "artist": "Tegi Pannu, Manni Sandhu",
-          "duration": "2:28",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5zUPoHkgqAr1XwTMNzNtGs"
-        },
-        {
-          "id": "tr_a14c675c",
-          "title": "Top Fella",
-          "artist": "Karan Aujla, Mxrci",
-          "duration": "3:21",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4x8JsInrhf0yWYFRpF4vRz"
-        },
-        {
-          "id": "tr_e05cfa5a",
-          "title": "5-7",
-          "artist": "Karan Aujla, Mxrci",
-          "duration": "2:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6PRFDCNAMLeSZimkPGrKMG"
-        },
-        {
-          "id": "tr_85e62943",
-          "title": "Trapped",
-          "artist": "Deep Dhaliwal, Anker Deol",
-          "duration": "2:35",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4nKmQHMguhj6r372HIzjsp"
-        },
-        {
-          "id": "tr_2ada3299",
-          "title": "Rich & Famous",
-          "artist": "Jasmine Sandlas, Navaan Sandhu, Mofusion",
-          "duration": "2:14",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2X1aB3uvTV4rj03HSsICSx"
-        },
-        {
-          "id": "tr_50464a4e",
-          "title": "Going High",
-          "artist": "JP47, Mad Mix",
-          "duration": "1:55",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2pdvCFecZszYQbaoOnrKPp"
-        },
-        {
-          "id": "tr_029f773f",
-          "title": "Sifar Safar",
-          "artist": "Karan Aujla",
-          "duration": "3:00",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3lQPwCmD918SyoiIkw1zqx"
-        },
-        {
-          "id": "tr_9e809294",
-          "title": "4PF",
-          "artist": "BIG KAY SMG, Baggh-e SMG, Farmaan SMG",
-          "duration": "3:03",
-          "spotifyTrackUrl": "https://open.spotify.com/track/04Gyftm06xrJ48BvqhxhIy"
-        },
-        {
-          "id": "tr_5739491e",
-          "title": "IYKYK",
-          "artist": "Jxggi, Dishant, Sickboi",
-          "duration": "2:35",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3Hp5UfErvtHw0SlkRPHkf9"
-        },
-        {
-          "id": "tr_4ce4ac9e",
-          "title": "Goin' Off",
-          "artist": "Karan Aujla, Mxrci",
-          "duration": "2:43",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3txE0SZnwamBhYB2ZQtHwU"
-        },
-        {
-          "id": "tr_75ae21d9",
-          "title": "Yeah",
-          "artist": "SAHIB, Sikander Kahlon, RMBO, Mxrci",
-          "duration": "3:26",
-          "spotifyTrackUrl": "https://open.spotify.com/track/51d3IT5Il7NU8GHia58WBa"
-        },
-        {
-          "id": "tr_c35b1f69",
-          "title": "Top G",
-          "artist": "Shubh",
-          "duration": "2:45",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0u4SME36stWEAC8qFjCH3h"
-        },
-        {
-          "id": "tr_d30ad3fb",
-          "title": "Game Over",
-          "artist": "Karan Aujla",
-          "duration": "2:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3uzO5S78QEW2GQuXmj4S5n"
-        },
-        {
-          "id": "tr_4bb73614",
-          "title": "Bexley .Road",
-          "artist": "Baggh-e SMG, BIG KAY SMG, Farmaan SMG",
-          "duration": "2:50",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0gHProQhPc0YQ2pDfGuIjn"
-        },
-        {
-          "id": "tr_4f6692b8",
-          "title": "Daytona",
-          "artist": "Karan Aujla, Ikky",
-          "duration": "3:13",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1dlCoq7vdDnuAzo3DYPTY4"
-        },
-        {
-          "id": "tr_29dfd096",
-          "title": "XYZ",
-          "artist": "Real Boss, Arvin Beatz",
-          "duration": "2:30",
-          "spotifyTrackUrl": "https://open.spotify.com/track/64cKGPrHXNM05AiRLX3Pm0"
-        },
-        {
-          "id": "tr_a8ce62a6",
-          "title": "SIN CITY",
-          "artist": "Karan Bhargava, Sharn, 40k",
-          "duration": "2:21",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6n3k7xddrkbDPCQSUGzB9C"
-        }
-      ]
-    },
-    {
-      "id": "pl_sp_7J1MaeQsUEsQVBMmc9cTcU",
-      "title": "FUNK THE RULES",
-      "slug": "funk-the-rules",
-      "category": "Genre",
-      "mood": "High Energy",
-      "year": "2026",
-      "description": "Heavy bass, zero filter. Turn it up.",
-      "curatorNote": "",
-      "coverUrl": "https://mosaic.scdn.co/640/ab67616d00001e020f2769981df15fc27044d428ab67616d00001e021c36f08e93828ae8ab98c5a5ab67616d00001e02471c1ef7573c4e3e46735975ab67616d00001e028f9c4a526f74962d4e98cb12",
-      "spotifyUrl": "https://open.spotify.com/playlist/7J1MaeQsUEsQVBMmc9cTcU",
-      "featured": false,
-      "visible": true,
-      "customButtons": [],
-      "tracks": [
-        {
-          "id": "tr_639ded20",
-          "title": "EASY MONEY",
-          "artist": "dvspair",
-          "duration": "1:44",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2o3sBRNGY3WpPMbuQBeMN6"
-        },
-        {
-          "id": "tr_f818f186",
-          "title": "pursuit - super slowed",
-          "artist": "isq",
-          "duration": "2:04",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1iUcqWuTFgIteSnAItMMr0"
-        },
-        {
-          "id": "tr_e0902293",
-          "title": "pyro - super slowed",
-          "artist": "ZERTAL",
-          "duration": "1:43",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3fmFjQWmEivvmHI0fgfbL1"
-        },
-        {
-          "id": "tr_b5648a6f",
-          "title": "ACIDTEKK - Slowed",
-          "artist": "HELLBLADE, MATORO",
-          "duration": "2:04",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0Dy7WZUD2fKHMNcksOhwV8"
-        },
-        {
-          "id": "tr_0d696cda",
-          "title": "LOW EFFORT",
-          "artist": "dvspair, CHERIZEM",
-          "duration": "1:19",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1powfkucT8JOQ5r37pD4Wu"
-        },
-        {
-          "id": "tr_b1286455",
-          "title": "addiction",
-          "artist": "LONOWN, Asenssia",
-          "duration": "3:28",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2T3vYzsy7BuHDR8bhwxyIp"
-        },
-        {
-          "id": "tr_d4b97503",
-          "title": "TURAN - Super Slowed",
-          "artist": "ASTXR, MC ETERNA",
-          "duration": "2:17",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7sU4IQXzWHNulFC3uN5V8y"
-        },
-        {
-          "id": "tr_f43c5bbf",
-          "title": "pussypodium - Slowed",
-          "artist": "akiaura, LONOWN",
-          "duration": "3:31",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7HIbewxNvNHNfn8QMDh6WS"
-        },
-        {
-          "id": "tr_9de66ac9",
-          "title": "smezir_2 - Slowed",
-          "artist": "ilyhiryu",
-          "duration": "3:59",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4ExwU40qYoWqamnyid9rXH"
-        },
-        {
-          "id": "tr_b9dd0a21",
-          "title": "pulsebreaker",
-          "artist": "OTVphonk, ZERTAL",
-          "duration": "1:58",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2c2g8f4fMNA3gnSDcrX5OD"
-        },
-        {
-          "id": "tr_42e5c18f",
-          "title": "discipline - Slowed",
-          "artist": "HELLBLADE",
-          "duration": "1:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1iVvOJIrgaF3LjW0YI5cLt"
-        },
-        {
-          "id": "tr_c709a118",
-          "title": "g0dd4mn",
-          "artist": "KILL0",
-          "duration": "1:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7C4hfgFXJlW5sUhssgcSah"
-        },
-        {
-          "id": "tr_703397f8",
-          "title": "Farben - Hardtekk Version - Super Slowed",
-          "artist": "Akureme, Atash",
-          "duration": "2:27",
-          "spotifyTrackUrl": "https://open.spotify.com/track/1WgGDGOfdd0Z8fakuWN9Yw"
-        },
-        {
-          "id": "tr_2e9a7612",
-          "title": "byebye.wav - Super Slowed",
-          "artist": "SXCREDMANE",
-          "duration": "2:26",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4bZhRqQIWRMUqb4igQsIjG"
-        },
-        {
-          "id": "tr_4f22089d",
-          "title": "TRIGGER - Slowed",
-          "artist": "dvspair",
-          "duration": "1:55",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3TZ1jEEuTWaEwNbQtXpndw"
-        },
-        {
-          "id": "tr_733298d4",
-          "title": "GODMODE",
-          "artist": "gef7est, Plur",
-          "duration": "2:39",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2lbNQ6JpyDOtpFdPYioT1J"
-        },
-        {
-          "id": "tr_53d8d011",
-          "title": "Struggle - Slowed",
-          "artist": "onimanxd",
-          "duration": "1:51",
-          "spotifyTrackUrl": "https://open.spotify.com/track/3rcNjuY8uGSRj2eSQmH3Xr"
-        },
-        {
-          "id": "tr_fbbe8e4b",
-          "title": "Montagem Na Volta - Slowed",
-          "artist": "ALTERSEREN, Clayzn, Zericxxn",
-          "duration": "1:30",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0hlnQjtMfoKQHsGDBN3McT"
-        }
-      ]
-    },
-    {
-      "id": "pl_sp_14TCwAkUXtRg0nphhVGrjH",
-      "title": "Ishq After Midnight - Punjabi",
-      "slug": "ishq-after-midnight-punjabi",
-      "category": "Mood",
-      "mood": "Late Night, Romantic",
-      "year": "2026",
-      "description": "Some feelings just sound better in Punjabi. Soft Punjabi love songs, slow romance, and crushing vibes.",
-      "curatorNote": "",
-      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84628d0d990abc8b8e4afd490c",
-      "spotifyUrl": "https://open.spotify.com/playlist/14TCwAkUXtRg0nphhVGrjH",
-      "featured": false,
-      "visible": true,
-      "customButtons": [],
-      "tracks": [
-        {
-          "id": "tr_26d4a444",
-          "title": "Why?",
-          "artist": "Kunwarr, Dishant",
-          "duration": "2:37",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4N26X9sL75PL7UgVQPsOiG"
-        },
-        {
-          "id": "tr_87371301",
-          "title": "It's Your Choice (feat. Pranjal Dahiya)",
-          "artist": "SHIVXM, Pranjal Dahiya",
-          "duration": "2:39",
-          "spotifyTrackUrl": "https://open.spotify.com/track/667LFO5awGyzwrG8mGfb0d"
-        },
-        {
-          "id": "tr_81b74c31",
-          "title": "GLIMPSE",
-          "artist": "SV",
-          "duration": "3:06",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5chfX7DUwkXoAxRW7op2xj"
-        },
-        {
-          "id": "tr_3f11be36",
-          "title": "Attraction",
-          "artist": "Sukha, Prodgk",
-          "duration": "3:03",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0biuGbhZwYnuUwMOi4fvaN"
-        },
-        {
-          "id": "tr_a27b48a6",
-          "title": "Letter To Her",
-          "artist": "Kunwarr, Karan Thabal, JayB Singh",
-          "duration": "3:15",
-          "spotifyTrackUrl": "https://open.spotify.com/track/7dyPxxWUY68kZUpzI6UMLc"
-        },
-        {
-          "id": "tr_da82701d",
-          "title": "Lifeline",
-          "artist": "Amber, Prodgk",
-          "duration": "2:21",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2RCghOjk8nX4AXTgVVaW42"
-        },
-        {
-          "id": "tr_fd1226dd",
-          "title": "Piche Tere",
-          "artist": "Kunwarr, Dishant",
-          "duration": "2:00",
-          "spotifyTrackUrl": "https://open.spotify.com/track/4ZWoJ4tRi74mHHnItB3k9h"
-        },
-        {
-          "id": "tr_e44604a5",
-          "title": "Crazy4U",
-          "artist": "Kunwarr, Dishant",
-          "duration": "2:00",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2bvTF18ny11LZOz0uRuOEq"
-        },
-        {
-          "id": "tr_6f28d255",
-          "title": "Two Reasons",
-          "artist": "Amber, Prodgk",
-          "duration": "2:30",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0NeMEr9DrlEzaFOK7kOwlh"
-        },
-        {
-          "id": "tr_767a8b72",
-          "title": "Laapata",
-          "artist": "Bir, Daaku, Kunwarr",
-          "duration": "2:57",
-          "spotifyTrackUrl": "https://open.spotify.com/track/26pMGdf7OKRoVW04fnVobc"
-        },
-        {
-          "id": "tr_d7d2d9f0",
-          "title": "Dil Dardeh",
-          "artist": "Sukha, The PropheC, Navaan Sandhu, JayB Singh",
-          "duration": "3:15",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0ku4NlnENAuhWyYnKfI4DA"
-        },
-        {
-          "id": "tr_47821bc3",
-          "title": "GALL",
-          "artist": "Kunwarr",
-          "duration": "1:50",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5sx0m0wBSiIlzsjAdczFMl"
-        },
-        {
-          "id": "tr_b51125ee",
-          "title": "Stuck On You",
-          "artist": "Harrdy Sandhu, Bharath",
-          "duration": "2:33",
-          "spotifyTrackUrl": "https://open.spotify.com/track/6JDHJPtUGGacZxwNbDI0wy"
-        },
-        {
-          "id": "tr_1e670509",
-          "title": "Dreams",
-          "artist": "Amber, Prodgk",
-          "duration": "2:35",
-          "spotifyTrackUrl": "https://open.spotify.com/track/07o00TomLh2ZLGRZ2m1gZK"
-        },
-        {
-          "id": "tr_bb982c40",
-          "title": "Sensation",
-          "artist": "Zehr Vibe, Intense, Sardar Khehra",
-          "duration": "2:48",
-          "spotifyTrackUrl": "https://open.spotify.com/track/2fEsBuz3CWwRyW6TFAsZ1J"
-        },
-        {
-          "id": "tr_0c83feef",
-          "title": "Hypnotic",
-          "artist": "Deep Dhaliwal, Anker Deol",
-          "duration": "2:27",
-          "spotifyTrackUrl": "https://open.spotify.com/track/55nrl1ScrRDCv1ORLoEMlG"
-        },
-        {
-          "id": "tr_ce2cb83f",
-          "title": "Karde Haan",
-          "artist": "Akhil, Manni Sandhu",
-          "duration": "3:33",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0gnkDCKeOKKbWlZPGoWJFG"
-        },
-        {
-          "id": "tr_e1ff9e75",
-          "title": "She ain’t easy",
-          "artist": "Navaan Sandhu, RXTRO",
-          "duration": "3:11",
-          "spotifyTrackUrl": "https://open.spotify.com/track/5y89pQ19OoAtrINHue853I"
-        },
-        {
-          "id": "tr_26d75dc2",
-          "title": "Behja",
-          "artist": "Parmish Verma, Starboy X, MC SQUARE",
-          "duration": "2:34",
-          "spotifyTrackUrl": "https://open.spotify.com/track/22zhpQYauT1cOoO4IUYhGW"
-        },
-        {
-          "id": "tr_836b60e9",
-          "title": "Deewane",
-          "artist": "Navaan Sandhu, Bir, Daaku",
-          "duration": "3:26",
-          "spotifyTrackUrl": "https://open.spotify.com/track/0S4PcH3EYQYIeLs6nLOpF1"
+          "id": "tr_0ef91f65",
+          "title": "Jannatan Di Hoor",
+          "artist": "Mansimran Sandhu, Hiten",
+          "duration": "2:15",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1xBKPuIZRGSr04unuos8Ea"
         }
       ]
     }
